@@ -653,6 +653,8 @@ TRIAL_S = 8.0            # each trial records this long after Start (after drivi
 TRIAL_LEAD_S = 10.0      # auto-drive: default walk-out time between Start and the truck starting to drive
 TRIAL_ORDER = os.path.join(HERE, "data", "trial_order.csv")    # made by make_trials.py
 TRIALS_CSV = os.path.join(HERE, "data", "trials.csv")
+TRIAL_PHOTOS = os.path.join(HERE, "data", "trial_photos")   # camera frames saved during each trial
+TRIAL_PHOTO_S = (2.0, 5.0)  # seconds into the trial window
 TRIAL_COLS = ["trial", "date", "time", "distance_ft", "lighting", "target",
               "camera_detected", "camera_first_s", "camera_conf", "camera_box_h", "camera_seen_any_distance",
               "ultrasonic_detected", "ultrasonic_first_s", "ultrasonic_cm", "ultrasonic_min_cm",
@@ -774,6 +776,18 @@ class Trials:
             self.radio.drive(self.drive_key[0], None)       # stop at once; the thread then tidies up
         return None
 
+    def save_photo(self, at_s):
+        cam = self.radio.camera
+        if not (cam and cam.jpeg and self.running):
+            return
+        try:
+            os.makedirs(TRIAL_PHOTOS, exist_ok=True)
+            name = f"trial{int(self.running['trial']):02d}_{time.strftime('%Y%m%d_%H%M%S')}_{at_s:g}s.jpg"
+            with open(os.path.join(TRIAL_PHOTOS, name), "wb") as f:
+                f.write(cam.jpeg)
+        except OSError:
+            pass
+
     def record(self):
         r, prox, det, t0 = self.radio, self.radio.proximity, self.radio.detector, self.t0
         stop_cm = prox.stop_cm
@@ -781,7 +795,10 @@ class Trials:
         last_at, near0, living0 = prox.at, det.near_at if det else 0.0, det.living_at if det else 0.0
         seen_any, box_h = False, 0.0
         blocked0 = r.blocked()
+        shots = list(TRIAL_PHOTO_S)                # camera photos for checking where the target was
         while time.time() - t0 < TRIAL_S and not self.abort.is_set():
+            if shots and time.time() - t0 >= shots[0]:
+                self.save_photo(shots.pop(0))
             if prox.at != last_at:
                 last_at = prox.at
                 readings.append((last_at - t0, prox.cm))
