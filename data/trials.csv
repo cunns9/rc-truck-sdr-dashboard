@@ -1,7 +1,1 @@
 trial,date,time,distance_ft,lighting,target,camera_detected,camera_first_s,camera_conf,camera_box_h,camera_seen_any_distance,ultrasonic_detected,ultrasonic_first_s,ultrasonic_cm,ultrasonic_min_cm,blocked_at_start,auto_drive,truck_driving,truck_stopped,stopped_by,stop_at_s,mac_reaction_ms,time_to_stop_s,stop_cm,camera_cal_cm,safety_stop_on,camera_stop_on,notes
-5,2026-12-04,10:40:50,3,bright,person_walking,yes,6.54,0.9,0.958,yes,yes,0.54,140,64,no,yes,yes,yes,sensor,0.55,9,,183,183,yes,yes,
-6,2026-12-04,10:41:13,1,bright,person_walking,yes,3.29,0.88,0.983,yes,yes,0.7,80,51,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
-7,2026-12-04,10:41:52,5,bright,person_walking,no,,,,yes,yes,0.91,101,77,no,yes,yes,yes,sensor,0.93,14,,183,183,yes,yes,
-8,2026-12-04,10:42:16,3,dim,person_standing,yes,7.31,0.89,0.821,yes,yes,0.18,136,64,no,yes,yes,yes,sensor,0.18,8,,183,183,yes,yes,
-9,2026-12-04,10:42:39,1,bright,person_standing,yes,7.71,0.82,0.766,yes,yes,0.52,112,64,no,yes,yes,yes,sensor,0.55,28,,183,183,yes,yes,
-10,2026-12-04,10:43:04,3,bright,bag,yes,0.7,0.91,0.871,yes,yes,0.76,124,70,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
