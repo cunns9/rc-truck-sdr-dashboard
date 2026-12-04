@@ -142,6 +142,34 @@ Run the dashboard: `python3 server.py` then open http://localhost:8642
   standing on the 6 ft mark (no echo), and by the end the camera was tilted down at the floor.
 - Calibrate button now has a 10 s walk-out countdown with beeps (one person can do it).
 
+## 2026-12-04: station fixed, camera calibrated, voice-guided trials
+
+- Pulled the analysis notebook pushed from home (37c1611). Moved the 19 uncalibrated rows
+  from Nov 13/18 to `data/practice_trials.csv` (merged headers).
+- Station problems found and fixed, each with a saved frame in `data/range_checks/`:
+  the camera saw the laptop seat (station turned to open floor); the HC-SR04, stacked
+  under a camera tilted down, echoed off the shiny floor (moved beside the camera, tipped
+  up: 0% echoes on empty floor); the truck on its stand in front of the sensor caused
+  nonstop false stops and stuttering wheels (moved behind the station: 0 false stops
+  while driving).
+- New tools: `range_check.py` (sensor + camera per mark, logs `data/range_checks.csv` +
+  a frame), `sensor_watch.py` (says the sensor reading aloud while aiming it),
+  `mark_overlay.py` (rough floor-line guide on a camera frame; see PITCH_SETUP.md),
+  `trial_voice.py` (reads each trial's instructions aloud), `trial_sheet.py` (photo
+  contact sheets). `server.py` now saves 2 camera photos per trial (`data/trial_photos/`).
+- Camera calibrated 10:26 on the 6 ft sticker: `min_box_h` 0.796. Box heights: 3 ft 0.98,
+  5 ft 0.86, 6 ft 0.79, 7 ft 0.73. 5 ft holds, 7 ft clears, empty clears. Re-checked
+  10:48 after the station moved: same numbers. Marks were stickers placed by eye (not
+  tape-measured).
+- HC-SR04 barely sees a person (loose clothing): about 0-30% echoes at 3-6 ft. A flat board
+  at 3 ft gives ~50%. This is a finding, not a fault.
+- Decisions: the truck stands in for a mine/construction-site truck that must stop for
+  people (TRIAL_PLAN "The setting"); keep the 20 object trials; drop lighting (the lab
+  can't be dimmed, all trials are "room").
+- Trials: 31 run, most invalid (truck in the sensor beam, objects never placed, wrong
+  distance; the photos showed it). Kept 1, 3, 5, 8 (a second person), 17; the rest are in
+  practice with notes. Finish everything on Wednesday 2026-12-09 (NEXT_CLASS.md).
+
 ## Open issues / next steps
 1. **Mac networking:** the Mac is on the lab WiFi (Ethernet inactive). Joining TruckCam
    would cut its internet. Options: plug Ethernet back in (preferred), put the camera on

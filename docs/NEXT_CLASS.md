@@ -3,17 +3,28 @@
 > **Pitch day:** the lines get set up again in the new room with blue tape and
 > `mark_overlay.py`; see [PITCH_SETUP.md](PITCH_SETUP.md).
 
-> **Friday 2026-11-20 plan** (from 2026-11-18, details in [PROGRESS.md](PROGRESS.md)):
-> 1. Plug in HackRF, Mega (sensor), ESP32-CAM; `python3 server.py`; open http://localhost:8642
->    (reload with the browser's ↻ button; the keyboard is a PC keyboard).
-> 2. Level the camera + sensor (straight ahead, ideally waist height; insulate between boards).
-> 3. Sensor range test on a person: stand at 3, 5, 6 ft and read the Person distance tile.
->    If it can't see a person at 6 ft, decide a shorter stop distance for BOTH stops.
-> 4. Calibrate: click "Calibrate on the 6 ft mark (10 s countdown)", walk to the mark,
->    hold still at the beep. Then check: 5 ft both hold, 7 ft both clear.
-> 5. Move trials 1-18 to data/practice_trials.csv, then run the real trials from 1 with
->    Auto-drive (T = start, 10 s walk-out, beep, 8 s drive, two beeps).
-> 6. End of class: commit, push as cunns9, log out of gh.
+> **Wednesday 2026-12-09 plan: finish everything** (what happened on 2026-12-04 is in
+> [PROGRESS.md](PROGRESS.md)). Bring **blue tape**, a **tape measure**, and a **bag, box, cup, chair**.
+> 1. Plug in HackRF, Mega (sensor), ESP32-CAM; `python3 server.py`; open http://localhost:8642.
+> 2. Station: face it **away from the laptop seat** at open floor. Sensor **beside** the camera,
+>    level or tipped up a little (pointing down, it echoes off the shiny floor). Camera aimed like
+>    `data/range_checks/20261204_104713_pre-recal.jpg` (far wall across the top third).
+>    **Truck on its stand BEHIND the station** (in front of the sensor, it causes false stops).
+> 3. Floor lines: `python3 mark_overlay.py` shows roughly where 1/3/5/6/7 ft fall. **Measure each
+>    with the tape measure** from the front of the sensor along the centre line and put a blue
+>    strip there. Run `mark_overlay.py` again to see the strips in the picture.
+> 4. Sensor check, nobody in view: `python3 sensor_watch.py 60` must say "clear" every time
+>    (also with the truck's wheels spinning).
+> 5. Calibrate the camera on the 6 ft strip (dashboard button, 10 s countdown). Check with
+>    `python3 range_check.py 7ft` (camera_blocked 0) and `range_check.py 5ft` (camera_blocked 1).
+> 6. Trials 1, 3, 5, 8, 17 (kept from 2026-12-04) used stickers + the old calibration. Recommended:
+>    move them to practice so all 80 trials share the taped marks and one calibration.
+> 7. Run the trials: `python3 trial_voice.py` in a second Terminal (reads each trial aloud),
+>    tick **Auto-drive** on the Trials card, press **T** each time. Lighting is "room" (dropped).
+>    Object trials: object on the strip, **nobody in view**. 1 ft = right in front of the station.
+>    ~25 s per trial, so 80 trials is under an hour.
+> 8. Every ~10 trials check the photos: `python3 trial_sheet.py 1,2,3,4 /tmp/check.jpg`.
+> 9. Wrap up: run `notebooks/safety_stop_analysis.ipynb`, commit, push as cunns9, log out of gh.
 
 > **Update 2026-11-13:** the LiDAR was dropped (the HC-SR04 on the Mega is the distance
 > sensor). The project now finishes with the approved experiment in
