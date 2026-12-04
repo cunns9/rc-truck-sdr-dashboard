@@ -11110,3 +11110,221 @@
 {"t": 1796404324.273, "event": "sensor_near", "cm": 79, "stop_cm": 183}
 {"t": 1796404324.449, "event": "sensor_clear", "cm": null}
 {"t": 1796404324.583, "event": "camera_person", "frame_at": 1796404324.57, "infer_ms": 11, "conf": 0.82, "box_h": 0.973, "sensor_cm": null}
+{"t": 1796404378.244, "event": "camera_person", "frame_at": 1796404378.232, "infer_ms": 11, "conf": 0.82, "box_h": 0.806, "sensor_cm": null}
+{"t": 1796404378.642, "event": "sensor_near", "cm": 162, "stop_cm": 183}
+{"t": 1796404378.744, "event": "sensor_clear", "cm": null}
+{"t": 1796404383.942, "event": "sensor_near", "cm": 154, "stop_cm": 183}
+{"t": 1796404384.13, "event": "sensor_clear", "cm": null}
+{"t": 1796404384.405, "event": "sensor_near", "cm": 145, "stop_cm": 183}
+{"t": 1796404384.507, "event": "sensor_clear", "cm": null}
+{"t": 1796404384.679, "event": "sensor_near", "cm": 122, "stop_cm": 183}
+{"t": 1796404384.863, "event": "sensor_clear", "cm": null}
+{"t": 1796404384.949, "event": "sensor_near", "cm": 126, "stop_cm": 183}
+{"t": 1796404385.117, "event": "sensor_clear", "cm": null}
+{"t": 1796404385.191, "event": "sensor_near", "cm": 130, "stop_cm": 183}
+{"t": 1796404385.293, "event": "sensor_clear", "cm": null}
+{"t": 1796404385.453, "event": "sensor_near", "cm": 132, "stop_cm": 183}
+{"t": 1796404385.863, "event": "sensor_clear", "cm": null}
+{"t": 1796404385.936, "event": "sensor_near", "cm": 131, "stop_cm": 183}
+{"t": 1796404386.19, "event": "sensor_clear", "cm": null}
+{"t": 1796404386.28, "event": "sensor_near", "cm": 132, "stop_cm": 183}
+{"t": 1796404386.375, "event": "sensor_clear", "cm": null}
+{"t": 1796404386.637, "event": "sensor_near", "cm": 129, "stop_cm": 183}
+{"t": 1796404386.87, "event": "sensor_clear", "cm": null}
+{"t": 1796404386.944, "event": "sensor_near", "cm": 118, "stop_cm": 183}
+{"t": 1796404388.779, "event": "sensor_clear", "cm": null}
+{"t": 1796404388.955, "event": "sensor_near", "cm": 129, "stop_cm": 183}
+{"t": 1796404389.188, "event": "sensor_clear", "cm": null}
+{"t": 1796404389.262, "event": "sensor_near", "cm": 129, "stop_cm": 183}
+{"t": 1796404389.758, "event": "sensor_clear", "cm": null}
+{"t": 1796404389.942, "event": "sensor_near", "cm": 131, "stop_cm": 183}
+{"t": 1796404390.307, "event": "sensor_clear", "cm": null}
+{"t": 1796404391.081, "event": "sensor_near", "cm": 131, "stop_cm": 183}
+{"t": 1796404391.318, "event": "sensor_clear", "cm": null}
+{"t": 1796404392.391, "event": "sensor_near", "cm": 132, "stop_cm": 183}
+{"t": 1796404393.35, "event": "sensor_clear", "cm": null}
+{"t": 1796404393.71, "event": "sensor_near", "cm": 130, "stop_cm": 183}
+{"t": 1796404394.955, "event": "sensor_clear", "cm": null}
+{"t": 1796404395.041, "event": "sensor_near", "cm": 130, "stop_cm": 183}
+{"t": 1796404395.226, "event": "sensor_clear", "cm": null}
+{"t": 1796404395.312, "event": "sensor_near", "cm": 132, "stop_cm": 183}
+{"t": 1796404395.414, "event": "sensor_clear", "cm": null}
+{"t": 1796404395.504, "event": "sensor_near", "cm": 131, "stop_cm": 183}
+{"t": 1796404395.598, "event": "sensor_clear", "cm": null}
+{"t": 1796404396.078, "event": "sensor_near", "cm": 129, "stop_cm": 183}
+{"t": 1796404396.18, "event": "sensor_clear", "cm": null}
+{"t": 1796404396.344, "event": "sensor_near", "cm": 142, "stop_cm": 183}
+{"t": 1796404396.577, "event": "sensor_clear", "cm": null}
+{"t": 1796404397.151, "event": "sensor_near", "cm": 139, "stop_cm": 183}
+{"t": 1796404397.245, "event": "sensor_clear", "cm": null}
+{"t": 1796404397.331, "event": "sensor_near", "cm": 137, "stop_cm": 183}
+{"t": 1796404397.433, "event": "sensor_clear", "cm": null}
+{"t": 1796404397.524, "event": "sensor_near", "cm": 136, "stop_cm": 183}
+{"t": 1796404397.618, "event": "sensor_clear", "cm": null}
+{"t": 1796404397.704, "event": "sensor_near", "cm": 134, "stop_cm": 183}
+{"t": 1796404398.162, "event": "sensor_clear", "cm": null}
+{"t": 1796404398.253, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796404398.351, "event": "sensor_clear", "cm": null}
+{"t": 1796404398.425, "event": "sensor_near", "cm": 121, "stop_cm": 183}
+{"t": 1796404398.961, "event": "sensor_clear", "cm": null}
+{"t": 1796404399.731, "event": "sensor_near", "cm": 122, "stop_cm": 183}
+{"t": 1796404399.985, "event": "sensor_clear", "cm": null}
+{"t": 1796404400.059, "event": "sensor_near", "cm": 121, "stop_cm": 183}
+{"t": 1796404401.329, "event": "sensor_clear", "cm": null}
+{"t": 1796404401.402, "event": "sensor_near", "cm": 123, "stop_cm": 183}
+{"t": 1796404402.525, "event": "sensor_clear", "cm": null}
+{"t": 1796404402.615, "event": "sensor_near", "cm": 135, "stop_cm": 183}
+{"t": 1796404403.631, "event": "sensor_clear", "cm": null}
+{"t": 1796404403.893, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796404404.818, "event": "sensor_clear", "cm": null}
+{"t": 1796404404.884, "event": "sensor_near", "cm": 120, "stop_cm": 183}
+{"t": 1796404405.338, "event": "sensor_clear", "cm": null}
+{"t": 1796404405.424, "event": "sensor_near", "cm": 115, "stop_cm": 183}
+{"t": 1796404405.527, "event": "sensor_clear", "cm": null}
+{"t": 1796404405.597, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796404406.907, "event": "sensor_clear", "cm": null}
+{"t": 1796404407.092, "event": "sensor_near", "cm": 136, "stop_cm": 183}
+{"t": 1796404407.194, "event": "sensor_clear", "cm": null}
+{"t": 1796404407.37, "event": "sensor_near", "cm": 139, "stop_cm": 183}
+{"t": 1796404407.464, "event": "sensor_clear", "cm": null}
+{"t": 1796404407.554, "event": "sensor_near", "cm": 138, "stop_cm": 183}
+{"t": 1796404407.73, "event": "sensor_clear", "cm": null}
+{"t": 1796404408.013, "event": "sensor_near", "cm": 116, "stop_cm": 183}
+{"t": 1796404409.897, "event": "sensor_clear", "cm": null}
+{"t": 1796404409.975, "event": "sensor_near", "cm": 112, "stop_cm": 183}
+{"t": 1796404412.674, "event": "sensor_clear", "cm": null}
+{"t": 1796404412.736, "event": "sensor_near", "cm": 115, "stop_cm": 183}
+{"t": 1796404413.1, "event": "sensor_clear", "cm": null}
+{"t": 1796404413.166, "event": "sensor_near", "cm": 114, "stop_cm": 183}
+{"t": 1796404413.424, "event": "sensor_clear", "cm": null}
+{"t": 1796404413.51, "event": "sensor_near", "cm": 112, "stop_cm": 183}
+{"t": 1796404416.049, "event": "sensor_clear", "cm": null}
+{"t": 1796404416.119, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796404416.95, "event": "sensor_clear", "cm": null}
+{"t": 1796404417.106, "event": "sensor_near", "cm": 106, "stop_cm": 183}
+{"t": 1796404417.479, "event": "sensor_clear", "cm": null}
+{"t": 1796404417.659, "event": "sensor_near", "cm": 112, "stop_cm": 183}
+{"t": 1796404417.761, "event": "sensor_clear", "cm": null}
+{"t": 1796404417.835, "event": "sensor_near", "cm": 102, "stop_cm": 183}
+{"t": 1796404418.511, "event": "sensor_clear", "cm": null}
+{"t": 1796404418.867, "event": "sensor_near", "cm": 107, "stop_cm": 183}
+{"t": 1796404419.031, "event": "sensor_clear", "cm": null}
+{"t": 1796404419.408, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796404419.51, "event": "sensor_clear", "cm": null}
+{"t": 1796404419.776, "event": "sensor_near", "cm": 108, "stop_cm": 183}
+{"t": 1796404419.94, "event": "sensor_clear", "cm": null}
+{"t": 1796404420.01, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796404420.112, "event": "sensor_clear", "cm": null}
+{"t": 1796404420.493, "event": "sensor_near", "cm": 111, "stop_cm": 183}
+{"t": 1796404420.784, "event": "sensor_clear", "cm": null}
+{"t": 1796404420.853, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796404421.447, "event": "sensor_clear", "cm": null}
+{"t": 1796404421.533, "event": "sensor_near", "cm": 108, "stop_cm": 183}
+{"t": 1796404422.32, "event": "sensor_clear", "cm": null}
+{"t": 1796404422.688, "event": "sensor_near", "cm": 112, "stop_cm": 183}
+{"t": 1796404424.319, "event": "sensor_clear", "cm": null}
+{"t": 1796404424.587, "event": "camera_person", "frame_at": 1796404424.576, "infer_ms": 10, "conf": 0.66, "box_h": 0.951, "sensor_cm": null}
+{"t": 1796404424.786, "event": "sensor_near", "cm": 119, "stop_cm": 183}
+{"t": 1796404424.888, "event": "sensor_clear", "cm": null}
+{"t": 1796404425.437, "event": "sensor_near", "cm": 104, "stop_cm": 183}
+{"t": 1796404426.76, "event": "sensor_clear", "cm": null}
+{"t": 1796404426.846, "event": "sensor_near", "cm": 111, "stop_cm": 183}
+{"t": 1796404427.161, "event": "sensor_clear", "cm": null}
+{"t": 1796404427.231, "event": "sensor_near", "cm": 107, "stop_cm": 183}
+{"t": 1796404427.493, "event": "sensor_clear", "cm": null}
+{"t": 1796404427.558, "event": "sensor_near", "cm": 122, "stop_cm": 183}
+{"t": 1796404427.952, "event": "sensor_clear", "cm": null}
+{"t": 1796404428.324, "event": "sensor_near", "cm": 133, "stop_cm": 183}
+{"t": 1796404428.914, "event": "sensor_clear", "cm": null}
+{"t": 1796404429.078, "event": "sensor_near", "cm": 149, "stop_cm": 183}
+{"t": 1796404429.254, "event": "sensor_clear", "cm": null}
+{"t": 1796404432.957, "event": "sensor_near", "cm": 167, "stop_cm": 183}
+{"t": 1796404434.136, "event": "sensor_clear", "cm": null}
+{"t": 1796404434.227, "event": "sensor_near", "cm": 152, "stop_cm": 183}
+{"t": 1796404434.329, "event": "sensor_clear", "cm": null}
+{"t": 1796404434.403, "event": "sensor_near", "cm": 152, "stop_cm": 183}
+{"t": 1796404434.755, "event": "sensor_clear", "cm": null}
+{"t": 1796404434.829, "event": "sensor_near", "cm": 157, "stop_cm": 183}
+{"t": 1796404435.021, "event": "sensor_clear", "cm": null}
+{"t": 1796404435.689, "event": "sensor_near", "cm": 156, "stop_cm": 183}
+{"t": 1796404435.791, "event": "sensor_clear", "cm": null}
+{"t": 1796404435.967, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796404436.061, "event": "sensor_clear", "cm": null}
+{"t": 1796404436.254, "event": "sensor_near", "cm": 157, "stop_cm": 183}
+{"t": 1796404436.59, "event": "sensor_clear", "cm": null}
+{"t": 1796404436.68, "event": "sensor_near", "cm": 156, "stop_cm": 183}
+{"t": 1796404436.774, "event": "sensor_clear", "cm": null}
+{"t": 1796404436.86, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796404436.954, "event": "sensor_clear", "cm": null}
+{"t": 1796404438.023, "event": "sensor_near", "cm": 116, "stop_cm": 183}
+{"t": 1796404438.126, "event": "sensor_clear", "cm": null}
+{"t": 1796404438.302, "event": "sensor_near", "cm": 147, "stop_cm": 183}
+{"t": 1796404438.384, "event": "sensor_clear", "cm": 200}
+{"t": 1796404439.076, "event": "sensor_near", "cm": 160, "stop_cm": 183}
+{"t": 1796404439.15, "event": "sensor_clear", "cm": 199}
+{"t": 1796404439.297, "event": "sensor_near", "cm": 137, "stop_cm": 183}
+{"t": 1796404439.371, "event": "sensor_clear", "cm": 199}
+{"t": 1796404440.956, "event": "sensor_near", "cm": 153, "stop_cm": 183}
+{"t": 1796404441.128, "event": "sensor_clear", "cm": null}
+{"t": 1796404441.882, "event": "sensor_near", "cm": 154, "stop_cm": 183}
+{"t": 1796404442.123, "event": "sensor_clear", "cm": null}
+{"t": 1796404442.607, "event": "sensor_near", "cm": 140, "stop_cm": 183}
+{"t": 1796404443.037, "event": "sensor_clear", "cm": null}
+{"t": 1796404443.119, "event": "sensor_near", "cm": 147, "stop_cm": 183}
+{"t": 1796404443.217, "event": "sensor_clear", "cm": null}
+{"t": 1796404443.303, "event": "sensor_near", "cm": 148, "stop_cm": 183}
+{"t": 1796404443.618, "event": "sensor_clear", "cm": null}
+{"t": 1796404444.884, "event": "sensor_near", "cm": 154, "stop_cm": 183}
+{"t": 1796404444.978, "event": "sensor_clear", "cm": null}
+{"t": 1796404445.642, "event": "sensor_near", "cm": 160, "stop_cm": 183}
+{"t": 1796404445.736, "event": "sensor_clear", "cm": null}
+{"t": 1796404448.967, "event": "sensor_near", "cm": 89, "stop_cm": 183}
+{"t": 1796404449.14, "event": "sensor_clear", "cm": null}
+{"t": 1796404449.197, "event": "sensor_near", "cm": 78, "stop_cm": 183}
+{"t": 1796404449.627, "event": "sensor_clear", "cm": null}
+{"t": 1796404449.889, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796404450.274, "event": "sensor_clear", "cm": null}
+{"t": 1796404450.327, "event": "sensor_near", "cm": 61, "stop_cm": 183}
+{"t": 1796404450.725, "event": "sensor_clear", "cm": null}
+{"t": 1796404450.905, "event": "sensor_near", "cm": 40, "stop_cm": 183}
+{"t": 1796404453.952, "event": "sensor_clear", "cm": null}
+{"t": 1796404454.018, "event": "sensor_near", "cm": 60, "stop_cm": 183}
+{"t": 1796404454.202, "event": "sensor_clear", "cm": null}
+{"t": 1796404454.378, "event": "sensor_near", "cm": 60, "stop_cm": 183}
+{"t": 1796404457.696, "event": "sensor_clear", "cm": null}
+{"t": 1796404457.765, "event": "sensor_near", "cm": 41, "stop_cm": 183}
+{"t": 1796404457.933, "event": "sensor_clear", "cm": null}
+{"t": 1796404457.995, "event": "sensor_near", "cm": 42, "stop_cm": 183}
+{"t": 1796404472.166, "event": "sensor_clear", "cm": null}
+{"t": 1796404472.248, "event": "sensor_near", "cm": 40, "stop_cm": 183}
+{"t": 1796404474.927, "event": "sensor_clear", "cm": null}
+{"t": 1796404475.009, "event": "sensor_near", "cm": 46, "stop_cm": 183}
+{"t": 1796404475.529, "event": "sensor_clear", "cm": null}
+{"t": 1796404475.595, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796404475.697, "event": "sensor_clear", "cm": null}
+{"t": 1796404475.845, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796404479.023, "event": "sensor_clear", "cm": null}
+{"t": 1796404479.089, "event": "sensor_near", "cm": 65, "stop_cm": 183}
+{"t": 1796404481.132, "event": "sensor_clear", "cm": null}
+{"t": 1796404481.198, "event": "sensor_near", "cm": 59, "stop_cm": 183}
+{"t": 1796404481.513, "event": "sensor_clear", "cm": null}
+{"t": 1796404481.579, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796404482.771, "event": "sensor_clear", "cm": null}
+{"t": 1796404482.824, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796404483.127, "event": "sensor_clear", "cm": null}
+{"t": 1796404483.295, "event": "sensor_near", "cm": 58, "stop_cm": 183}
+{"t": 1796404483.836, "event": "sensor_clear", "cm": null}
+{"t": 1796404484.016, "event": "sensor_near", "cm": 58, "stop_cm": 183}
+{"t": 1796404485.802, "event": "sensor_clear", "cm": null}
+{"t": 1796404485.879, "event": "sensor_near", "cm": 31, "stop_cm": 183}
+{"t": 1796404486.756, "event": "sensor_clear", "cm": null}
+{"t": 1796404487.043, "event": "camera_person", "frame_at": 1796404487.031, "infer_ms": 10, "conf": 0.78, "box_h": 0.975, "sensor_cm": null}
+{"t": 1796404487.133, "event": "sensor_near", "cm": 102, "stop_cm": 183}
+{"t": 1796404487.362, "event": "sensor_clear", "cm": null}
+{"t": 1796404491.757, "event": "sensor_near", "cm": 75, "stop_cm": 183}
+{"t": 1796404491.859, "event": "sensor_clear", "cm": null}
+{"t": 1796404491.925, "event": "sensor_near", "cm": 80, "stop_cm": 183}
+{"t": 1796404492.097, "event": "sensor_clear", "cm": null}
+{"t": 1796404492.154, "event": "sensor_near", "cm": 81, "stop_cm": 183}
+{"t": 1796404492.159, "event": "camera_person", "frame_at": 1796404492.146, "infer_ms": 12, "conf": 0.41, "box_h": 0.969, "sensor_cm": 81}
+{"t": 1796404492.765, "event": "sensor_clear", "cm": null}

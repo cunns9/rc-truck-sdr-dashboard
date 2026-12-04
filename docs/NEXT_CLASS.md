@@ -27,6 +27,12 @@
 >    ~25 s per trial, so 80 trials is under an hour.
 > 8. Every ~10 trials check the photos: `python3 trial_sheet.py 1,2,3,4 /tmp/check.jpg`.
 > 9. Wrap up: run `notebooks/safety_stop_analysis.ipynb`, commit, push as cunns9, log out of gh.
+> 10. Also for the pitch (see [PITCH_QUESTIONS.md](PITCH_QUESTIONS.md)):
+>    - **Speed test:** each vehicle forward for exactly 2 s beside the tape measure; speed = distance ÷ 2.
+>    - **Slow-motion video** of the wheels during stops → `time_to_stop_s` (stop command to wheels stopped).
+>    - **Loader:** its saved controls no longer work (re-paired). Remote on (truck remote off), find its
+>      channel, re-capture forward/reverse/left/right/lift-up/lift-down **and idle** on one channel, delete the old ones.
+>    - **Decide:** make the stops fail SAFE (hold while a sensor is offline)? Today both fail open.
 
 > **Update 2026-11-13:** the LiDAR was dropped (the HC-SR04 on the Mega is the distance
 > sensor). The project now finishes with the approved experiment in
