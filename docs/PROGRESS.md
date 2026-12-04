@@ -169,6 +169,13 @@ Run the dashboard: `python3 server.py` then open http://localhost:8642
 - Trials: 31 run, most invalid (truck in the sensor beam, objects never placed, wrong
   distance; the photos showed it). Kept 1, 3, 5, 8 (a second person), 17; the rest are in
   practice with notes. Finish everything on Wednesday 2026-12-09 (NEXT_CLASS.md).
+- 11:27-11:39 (professor present): `trial_voice.py` run, 17 more trials (22 in trials.csv).
+  Object trials were done right (object placed, nobody in view); trial 15 shows the
+  ultrasonic sensor stopping for a chair (145 cm) while the camera ignored it. But the camera
+  was knocked to point at the floor around 11:28, so person trials 2-22 only show legs and
+  the calibration doesn't apply (noted in each row). At 1 ft the sensor read 29-31 cm every
+  time while the camera didn't recognise a person (torso only): the two sensors cover each
+  other's blind spots.
 
 ## Open issues / next steps
 1. **Mac networking:** the Mac is on the lab WiFi (Ethernet inactive). Joining TruckCam

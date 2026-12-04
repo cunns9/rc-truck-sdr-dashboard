@@ -17,8 +17,10 @@
 >    (also with the truck's wheels spinning).
 > 5. Calibrate the camera on the 6 ft strip (dashboard button, 10 s countdown). Check with
 >    `python3 range_check.py 7ft` (camera_blocked 0) and `range_check.py 5ft` (camera_blocked 1).
-> 6. Trials 1, 3, 5, 8, 17 (kept from 2026-12-04) used stickers + the old calibration. Recommended:
->    move them to practice so all 80 trials share the taped marks and one calibration.
+> 6. `data/trials.csv` holds 22 trials from 2026-12-04 (stickers, not taped). Trials 2-22 from
+>    11:30-11:39 ran with the **camera knocked down to the floor** (see their notes and
+>    `data/trial_photos/sheet_20261204_1130-1139_2s.jpg`). Recommended: move all 22 to practice
+>    so all 80 trials share the taped marks and one calibration.
 > 7. Run the trials: `python3 trial_voice.py` in a second Terminal (reads each trial aloud),
 >    tick **Auto-drive** on the Trials card, press **T** each time. Lighting is "room" (dropped).
 >    Object trials: object on the strip, **nobody in view**. 1 ft = right in front of the station.

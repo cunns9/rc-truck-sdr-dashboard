@@ -1,6 +1,23 @@
 trial,date,time,distance_ft,lighting,target,camera_detected,camera_first_s,camera_conf,camera_box_h,camera_seen_any_distance,ultrasonic_detected,ultrasonic_first_s,ultrasonic_cm,ultrasonic_min_cm,blocked_at_start,auto_drive,truck_driving,truck_stopped,stopped_by,stop_at_s,mac_reaction_ms,time_to_stop_s,stop_cm,camera_cal_cm,safety_stop_on,camera_stop_on,notes
 1,2026-12-04,10:51:30,5,room,person_standing,yes,4.46,0.92,0.953,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
+2,2026-12-04,11:30:24,1,room,person_standing,yes,0.0,0.89,0.826,yes,yes,0.16,158,151,yes,yes,yes,yes,camera,0.03,26,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
 3,2026-12-04,10:52:20,5,room,person_standing,yes,4.54,0.93,0.981,yes,yes,5.99,69,44,no,yes,yes,yes,camera,4.54,3,,183,183,yes,yes,
+4,2026-12-04,11:30:46,3,room,person_standing,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
 5,2026-12-04,10:53:07,3,room,person_walking,yes,3.85,0.91,0.987,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
+6,2026-12-04,11:31:08,1,room,person_walking,yes,0.03,0.93,0.985,yes,yes,0.01,98,74,yes,yes,yes,yes,sensor+camera,0.01,3,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
+7,2026-12-04,11:31:33,5,room,person_walking,yes,3.56,0.88,0.779,yes,yes,3.51,135,132,no,yes,yes,yes,sensor,3.53,16,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
 8,2026-12-04,10:54:33,3,room,person_standing,yes,0.03,0.94,0.991,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes, second person (grey hoodie) stood on the mark
+9,2026-12-04,11:31:58,1,room,person_standing,yes,3.35,0.91,0.878,yes,yes,3.28,125,106,no,yes,yes,yes,sensor,3.3,16,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
+10,2026-12-04,11:32:21,3,room,bag,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+11,2026-12-04,11:32:45,5,room,person_standing,no,,,,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
+12,2026-12-04,11:33:27,1,room,cup,no,,,,yes,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+13,2026-12-04,11:34:14,3,room,box,no,,,,yes,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+14,2026-12-04,11:34:44,1,room,person_walking,yes,0.05,0.93,0.99,yes,yes,0.36,78,63,no,yes,yes,yes,camera,0.09,32,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
+15,2026-12-04,11:35:17,3,room,chair,no,,,,no,yes,0.02,147,145,yes,yes,yes,yes,sensor,0.01,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+16,2026-12-04,11:35:52,3,room,box,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
 17,2026-12-04,10:58:25,3,room,person_standing,yes,0.21,0.92,0.9,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
+18,2026-12-04,11:36:24,5,room,box,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+19,2026-12-04,11:37:39,5,room,bag,yes,2.93,0.86,0.77,yes,yes,2.68,142,139,no,yes,yes,yes,sensor,2.7,14,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+20,2026-12-04,11:38:18,1,room,cup,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+21,2026-12-04,11:38:48,1,room,person_walking,yes,5.61,0.87,0.989,yes,no,,,,no,yes,yes,yes,camera,5.63,20,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
+22,2026-12-04,11:39:13,5,room,chair,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
