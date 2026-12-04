@@ -1,5 +1,8 @@
 # Next class: start here
 
+> **Pitch day:** the lines get set up again in the new room with blue tape and
+> `mark_overlay.py`; see [PITCH_SETUP.md](PITCH_SETUP.md).
+
 > **Friday 2026-11-20 plan** (from 2026-11-18, details in [PROGRESS.md](PROGRESS.md)):
 > 1. Plug in HackRF, Mega (sensor), ESP32-CAM; `python3 server.py`; open http://localhost:8642
 >    (reload with the browser's ↻ button; the keyboard is a PC keyboard).
