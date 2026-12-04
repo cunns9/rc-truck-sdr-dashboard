@@ -21,3 +21,5 @@ trial,date,time,distance_ft,lighting,target,camera_detected,camera_first_s,camer
 20,2026-12-04,11:38:18,1,room,cup,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
 21,2026-12-04,11:38:48,1,room,person_walking,yes,5.61,0.87,0.989,yes,no,,,,no,yes,yes,yes,camera,5.63,20,,183,183,yes,yes,"CAMERA TILTED DOWN (floor only, people cut at the waist): 6 ft calibration invalid"
 22,2026-12-04,11:39:13,5,room,chair,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
+23,2026-12-04,12:01:21,3,room,person_standing,yes,5.55,0.88,0.984,yes,no,,,,no,yes,yes,yes,camera,5.56,9,,183,183,yes,yes,NOT A REAL TRIAL: T pressed by accident during the demo
+24,2026-12-04,12:02:50,5,room,person_standing,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,NOT A REAL TRIAL: T pressed by accident during the demo
