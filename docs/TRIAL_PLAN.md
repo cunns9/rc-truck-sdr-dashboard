@@ -8,6 +8,13 @@ This turns the truck from an engineering build into a data science experiment. T
 hardware already exists (see [PROGRESS.md](PROGRESS.md)). Trials run in the lab, and the
 analysis can be done on any laptop from the data file.
 
+## The setting
+
+The RC truck stands in for a **truck on a mine or construction site**. Its safety stop is
+there to protect **people**: when a person comes within 6 ft of the truck, it must stop.
+Sites are also full of things that are not people (boxes, bags, equipment, chairs), and the
+truck has to keep working around those, so it should **not** stop for them.
+
 ## Question
 
 How reliably do the truck's safety stops detect a person, and does using the camera and
@@ -32,13 +39,18 @@ in place:
 | Factor | Settings |
 |---|---|
 | Distance from the sensor station | 1 ft, 3 ft, 5 ft |
-| Lighting | Bright (lab lights on), dim (lights off / blinds closed) |
 | Person | Standing still, walking across |
 
-3 × 2 × 2 = **12 setups**. Each setup runs **5 times**, for **60 person trials**.
+3 × 2 = **6 setups**. Each setup runs **10 times**, for **60 person trials**.
+
+**Lighting dropped (2026-12-04):** the lab lights can't be dimmed, so every trial runs in
+normal room lighting (`lighting` = `room` in the data). The original plan crossed in
+bright vs dim; the trial order and counts per distance/person are unchanged.
 
 **Plus 20 "no person" trials**, with only an object in front of the station (chair, box,
-bag, cup). These measure **false alarms**: the truck stopping when it shouldn't.
+bag, cup) and **nobody in view**. These measure **false alarms**: the truck stopping for
+something that isn't a person. On a site, a truck that stops for every box can't get its
+work done.
 
 **Total: 80 trials**, about 2 class sessions.
 

@@ -9340,3 +9340,602 @@
 {"t": 1796399333.617, "event": "sensor_clear", "cm": null}
 {"t": 1796399333.707, "event": "sensor_near", "cm": 134, "stop_cm": 183}
 {"t": 1796399333.895, "event": "sensor_clear", "cm": null}
+{"t": 1796399480.571, "event": "trial_start", "trial": 1, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399482.009, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796399482.112, "event": "sensor_clear", "cm": null}
+{"t": 1796399482.374, "event": "sensor_near", "cm": 48, "stop_cm": 183}
+{"t": 1796399483.425, "event": "camera_person", "frame_at": 1796399483.411, "infer_ms": 12, "conf": 0.91, "box_h": 0.973, "sensor_cm": 84}
+{"t": 1796399484.336, "event": "sensor_clear", "cm": null}
+{"t": 1796399484.717, "event": "sensor_near", "cm": 156, "stop_cm": 183}
+{"t": 1796399484.905, "event": "sensor_clear", "cm": null}
+{"t": 1796399490.572, "event": "trial_drive", "trial": 1, "vehicle": "truck"}
+{"t": 1796399490.586, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399491.479, "event": "tx_resume", "control": "forward"}
+{"t": 1796399495.03, "event": "camera_person", "frame_at": 1796399494.996, "infer_ms": 31, "conf": 0.85, "box_h": 0.796, "sensor_cm": null}
+{"t": 1796399495.034, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399498.575, "event": "trial_saved", "trial": 1, "truck_stopped": "yes"}
+{"t": 1796399498.589, "event": "tx_released", "control": "idle"}
+{"t": 1796399505.053, "event": "camera_person", "frame_at": 1796399505.04, "infer_ms": 11, "conf": 0.87, "box_h": 0.972, "sensor_cm": null}
+{"t": 1796399505.244, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796399507.394, "event": "trial_start", "trial": 2, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399508.091, "event": "sensor_clear", "cm": null}
+{"t": 1796399508.267, "event": "sensor_near", "cm": 39, "stop_cm": 183}
+{"t": 1796399508.501, "event": "sensor_clear", "cm": null}
+{"t": 1796399508.644, "event": "sensor_near", "cm": 30, "stop_cm": 183}
+{"t": 1796399509.115, "event": "camera_person", "frame_at": 1796399509.104, "infer_ms": 10, "conf": 0.76, "box_h": 0.97, "sensor_cm": 50}
+{"t": 1796399509.582, "event": "sensor_clear", "cm": null}
+{"t": 1796399511.473, "event": "camera_person", "frame_at": 1796399511.46, "infer_ms": 11, "conf": 0.86, "box_h": 0.983, "sensor_cm": null}
+{"t": 1796399517.399, "event": "trial_drive", "trial": 2, "vehicle": "truck"}
+{"t": 1796399517.456, "event": "camera_person", "frame_at": 1796399517.441, "infer_ms": 14, "conf": 0.79, "box_h": 0.775, "sensor_cm": null}
+{"t": 1796399517.486, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399522.761, "event": "tx_resume", "control": "forward"}
+{"t": 1796399525.408, "event": "trial_saved", "trial": 2, "truck_stopped": "yes"}
+{"t": 1796399526.72, "event": "camera_person", "frame_at": 1796399526.709, "infer_ms": 10, "conf": 0.81, "box_h": 0.881, "sensor_cm": null}
+{"t": 1796399528.349, "event": "sensor_near", "cm": 164, "stop_cm": 183}
+{"t": 1796399530.212, "event": "sensor_clear", "cm": null}
+{"t": 1796399530.738, "event": "trial_start", "trial": 3, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399531.175, "event": "sensor_near", "cm": 26, "stop_cm": 183}
+{"t": 1796399531.978, "event": "camera_person", "frame_at": 1796399531.966, "infer_ms": 11, "conf": 0.71, "box_h": 0.969, "sensor_cm": 59}
+{"t": 1796399532.543, "event": "sensor_clear", "cm": null}
+{"t": 1796399532.629, "event": "sensor_near", "cm": 93, "stop_cm": 183}
+{"t": 1796399532.731, "event": "sensor_clear", "cm": null}
+{"t": 1796399532.801, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796399533.276, "event": "sensor_clear", "cm": null}
+{"t": 1796399533.46, "event": "sensor_near", "cm": 152, "stop_cm": 183}
+{"t": 1796399533.562, "event": "sensor_clear", "cm": null}
+{"t": 1796399540.743, "event": "trial_drive", "trial": 3, "vehicle": "truck"}
+{"t": 1796399545.283, "event": "camera_person", "frame_at": 1796399545.253, "infer_ms": 27, "conf": 0.87, "box_h": 0.771, "sensor_cm": null}
+{"t": 1796399545.287, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399546.73, "event": "sensor_near", "cm": 157, "stop_cm": 183}
+{"t": 1796399547.189, "event": "sensor_clear", "cm": null}
+{"t": 1796399547.566, "event": "sensor_near", "cm": 96, "stop_cm": 183}
+{"t": 1796399548.772, "event": "trial_saved", "trial": 3, "truck_stopped": "yes"}
+{"t": 1796399548.777, "event": "tx_released", "control": "idle"}
+{"t": 1796399549.597, "event": "sensor_clear", "cm": null}
+{"t": 1796399550.269, "event": "sensor_near", "cm": 29, "stop_cm": 183}
+{"t": 1796399550.363, "event": "sensor_clear", "cm": null}
+{"t": 1796399550.724, "event": "sensor_near", "cm": 19, "stop_cm": 183}
+{"t": 1796399552.202, "event": "sensor_clear", "cm": null}
+{"t": 1796399552.219, "event": "camera_person", "frame_at": 1796399552.208, "infer_ms": 10, "conf": 0.62, "box_h": 0.931, "sensor_cm": null}
+{"t": 1796399553.558, "event": "sensor_near", "cm": 20, "stop_cm": 183}
+{"t": 1796399553.584, "event": "trial_start", "trial": 4, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399553.787, "event": "sensor_clear", "cm": null}
+{"t": 1796399554.127, "event": "sensor_near", "cm": 31, "stop_cm": 183}
+{"t": 1796399555.308, "event": "camera_person", "frame_at": 1796399555.294, "infer_ms": 12, "conf": 0.58, "box_h": 0.981, "sensor_cm": 51}
+{"t": 1796399556.241, "event": "sensor_clear", "cm": null}
+{"t": 1796399556.31, "event": "sensor_near", "cm": 94, "stop_cm": 183}
+{"t": 1796399556.818, "event": "sensor_clear", "cm": null}
+{"t": 1796399556.904, "event": "sensor_near", "cm": 118, "stop_cm": 183}
+{"t": 1796399556.998, "event": "sensor_clear", "cm": null}
+{"t": 1796399563.585, "event": "trial_drive", "trial": 4, "vehicle": "truck"}
+{"t": 1796399568.499, "event": "camera_person", "frame_at": 1796399568.463, "infer_ms": 33, "conf": 0.89, "box_h": 0.768, "sensor_cm": null}
+{"t": 1796399568.506, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399571.609, "event": "trial_saved", "trial": 4, "truck_stopped": "yes"}
+{"t": 1796399571.619, "event": "tx_released", "control": "idle"}
+{"t": 1796399573.205, "event": "sensor_near", "cm": 146, "stop_cm": 183}
+{"t": 1796399573.307, "event": "sensor_clear", "cm": null}
+{"t": 1796399573.381, "event": "sensor_near", "cm": 142, "stop_cm": 183}
+{"t": 1796399573.66, "event": "sensor_clear", "cm": null}
+{"t": 1796399574.626, "event": "sensor_near", "cm": 81, "stop_cm": 183}
+{"t": 1796399574.729, "event": "sensor_clear", "cm": null}
+{"t": 1796399577.224, "event": "trial_start", "trial": 5, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399579.123, "event": "sensor_near", "cm": 72, "stop_cm": 183}
+{"t": 1796399579.93, "event": "sensor_clear", "cm": null}
+{"t": 1796399580.0, "event": "sensor_near", "cm": 79, "stop_cm": 183}
+{"t": 1796399580.56, "event": "camera_person", "frame_at": 1796399580.549, "infer_ms": 10, "conf": 0.74, "box_h": 0.977, "sensor_cm": 81}
+{"t": 1796399581.7, "event": "sensor_clear", "cm": null}
+{"t": 1796399581.786, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796399581.88, "event": "sensor_clear", "cm": null}
+{"t": 1796399581.97, "event": "sensor_near", "cm": 132, "stop_cm": 183}
+{"t": 1796399582.068, "event": "sensor_clear", "cm": null}
+{"t": 1796399582.158, "event": "sensor_near", "cm": 140, "stop_cm": 183}
+{"t": 1796399582.412, "event": "sensor_clear", "cm": null}
+{"t": 1796399582.592, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796399582.695, "event": "sensor_clear", "cm": null}
+{"t": 1796399582.781, "event": "sensor_near", "cm": 158, "stop_cm": 183}
+{"t": 1796399582.875, "event": "sensor_clear", "cm": null}
+{"t": 1796399587.224, "event": "trial_drive", "trial": 5, "vehicle": "truck"}
+{"t": 1796399587.238, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399588.181, "event": "tx_resume", "control": "forward"}
+{"t": 1796399591.07, "event": "camera_person", "frame_at": 1796399591.039, "infer_ms": 28, "conf": 0.9, "box_h": 0.828, "sensor_cm": null}
+{"t": 1796399591.081, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399595.26, "event": "trial_saved", "trial": 5, "truck_stopped": "yes"}
+{"t": 1796399595.291, "event": "tx_released", "control": "idle"}
+{"t": 1796399600.347, "event": "sensor_near", "cm": 63, "stop_cm": 183}
+{"t": 1796399600.632, "event": "camera_person", "frame_at": 1796399600.619, "infer_ms": 10, "conf": 0.77, "box_h": 0.96, "sensor_cm": 16}
+{"t": 1796399601.529, "event": "trial_start", "trial": 6, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399602.539, "event": "camera_person", "frame_at": 1796399602.527, "infer_ms": 10, "conf": 0.49, "box_h": 0.974, "sensor_cm": 43}
+{"t": 1796399603.329, "event": "sensor_clear", "cm": null}
+{"t": 1796399611.533, "event": "trial_drive", "trial": 6, "vehicle": "truck"}
+{"t": 1796399616.1, "event": "camera_person", "frame_at": 1796399616.07, "infer_ms": 27, "conf": 0.87, "box_h": 0.796, "sensor_cm": null}
+{"t": 1796399616.111, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399619.356, "event": "sensor_near", "cm": 159, "stop_cm": 183}
+{"t": 1796399619.528, "event": "sensor_clear", "cm": null}
+{"t": 1796399619.545, "event": "trial_saved", "trial": 6, "truck_stopped": "yes"}
+{"t": 1796399619.551, "event": "tx_released", "control": "idle"}
+{"t": 1796399619.995, "event": "sensor_near", "cm": 126, "stop_cm": 183}
+{"t": 1796399620.249, "event": "sensor_clear", "cm": null}
+{"t": 1796399623.742, "event": "sensor_near", "cm": 50, "stop_cm": 183}
+{"t": 1796399623.845, "event": "sensor_clear", "cm": null}
+{"t": 1796399623.988, "event": "sensor_near", "cm": 38, "stop_cm": 183}
+{"t": 1796399624.435, "event": "sensor_clear", "cm": null}
+{"t": 1796399625.004, "event": "sensor_near", "cm": 32, "stop_cm": 183}
+{"t": 1796399625.185, "event": "trial_start", "trial": 7, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399625.397, "event": "sensor_clear", "cm": null}
+{"t": 1796399625.479, "event": "sensor_near", "cm": 33, "stop_cm": 183}
+{"t": 1796399626.122, "event": "sensor_clear", "cm": null}
+{"t": 1796399626.691, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796399627.039, "event": "sensor_clear", "cm": null}
+{"t": 1796399627.216, "event": "sensor_near", "cm": 33, "stop_cm": 183}
+{"t": 1796399628.866, "event": "sensor_clear", "cm": null}
+{"t": 1796399635.186, "event": "trial_drive", "trial": 7, "vehicle": "truck"}
+{"t": 1796399635.83, "event": "camera_person", "frame_at": 1796399635.797, "infer_ms": 29, "conf": 0.85, "box_h": 0.988, "sensor_cm": null}
+{"t": 1796399635.846, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399639.368, "event": "sensor_near", "cm": 151, "stop_cm": 183}
+{"t": 1796399639.47, "event": "sensor_clear", "cm": null}
+{"t": 1796399639.851, "event": "sensor_near", "cm": 139, "stop_cm": 183}
+{"t": 1796399640.044, "event": "sensor_clear", "cm": null}
+{"t": 1796399640.4, "event": "sensor_near", "cm": 123, "stop_cm": 183}
+{"t": 1796399640.867, "event": "sensor_clear", "cm": null}
+{"t": 1796399641.444, "event": "sensor_near", "cm": 114, "stop_cm": 183}
+{"t": 1796399641.694, "event": "sensor_clear", "cm": null}
+{"t": 1796399642.186, "event": "tx_resume", "control": "forward"}
+{"t": 1796399643.008, "event": "camera_person", "frame_at": 1796399642.972, "infer_ms": 34, "conf": 0.82, "box_h": 0.976, "sensor_cm": null}
+{"t": 1796399643.022, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399643.14, "event": "sensor_near", "cm": 102, "stop_cm": 183}
+{"t": 1796399643.214, "event": "trial_saved", "trial": 7, "truck_stopped": "yes"}
+{"t": 1796399643.218, "event": "tx_released", "control": "idle"}
+{"t": 1796399643.242, "event": "sensor_clear", "cm": null}
+{"t": 1796399645.782, "event": "sensor_near", "cm": 80, "stop_cm": 183}
+{"t": 1796399646.49, "event": "sensor_clear", "cm": null}
+{"t": 1796399646.67, "event": "sensor_near", "cm": 90, "stop_cm": 183}
+{"t": 1796399646.773, "event": "sensor_clear", "cm": null}
+{"t": 1796399647.129, "event": "sensor_near", "cm": 107, "stop_cm": 183}
+{"t": 1796399647.715, "event": "sensor_clear", "cm": null}
+{"t": 1796399647.875, "event": "sensor_near", "cm": 117, "stop_cm": 183}
+{"t": 1796399648.735, "event": "sensor_clear", "cm": null}
+{"t": 1796399649.013, "event": "sensor_near", "cm": 167, "stop_cm": 183}
+{"t": 1796399649.103, "event": "sensor_clear", "cm": 199}
+{"t": 1796399649.378, "event": "sensor_near", "cm": 169, "stop_cm": 183}
+{"t": 1796399649.48, "event": "sensor_clear", "cm": null}
+{"t": 1796399649.75, "event": "sensor_near", "cm": 151, "stop_cm": 183}
+{"t": 1796399650.021, "event": "sensor_clear", "cm": null}
+{"t": 1796399650.09, "event": "sensor_near", "cm": 147, "stop_cm": 183}
+{"t": 1796399651.581, "event": "sensor_clear", "cm": null}
+{"t": 1796399651.667, "event": "sensor_near", "cm": 106, "stop_cm": 183}
+{"t": 1796399652.458, "event": "sensor_clear", "cm": null}
+{"t": 1796399652.544, "event": "sensor_near", "cm": 130, "stop_cm": 183}
+{"t": 1796399652.638, "event": "sensor_clear", "cm": null}
+{"t": 1796399652.728, "event": "sensor_near", "cm": 131, "stop_cm": 183}
+{"t": 1796399652.9, "event": "sensor_clear", "cm": null}
+{"t": 1796399652.99, "event": "sensor_near", "cm": 135, "stop_cm": 183}
+{"t": 1796399653.092, "event": "sensor_clear", "cm": null}
+{"t": 1796399653.166, "event": "sensor_near", "cm": 139, "stop_cm": 183}
+{"t": 1796399653.269, "event": "sensor_clear", "cm": null}
+{"t": 1796399653.555, "event": "sensor_near", "cm": 161, "stop_cm": 183}
+{"t": 1796399653.649, "event": "sensor_clear", "cm": null}
+{"t": 1796399659.535, "event": "sensor_near", "cm": 172, "stop_cm": 183}
+{"t": 1796399659.629, "event": "sensor_clear", "cm": null}
+{"t": 1796399660.215, "event": "sensor_near", "cm": 138, "stop_cm": 183}
+{"t": 1796399660.309, "event": "sensor_clear", "cm": null}
+{"t": 1796399660.395, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796399661.624, "event": "sensor_clear", "cm": null}
+{"t": 1796399661.706, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796399661.8, "event": "sensor_clear", "cm": null}
+{"t": 1796399663.448, "event": "trial_start", "trial": 8, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399664.741, "event": "sensor_near", "cm": 50, "stop_cm": 183}
+{"t": 1796399664.835, "event": "sensor_clear", "cm": null}
+{"t": 1796399664.917, "event": "sensor_near", "cm": 75, "stop_cm": 183}
+{"t": 1796399665.089, "event": "sensor_clear", "cm": null}
+{"t": 1796399665.171, "event": "sensor_near", "cm": 89, "stop_cm": 183}
+{"t": 1796399665.273, "event": "sensor_clear", "cm": null}
+{"t": 1796399673.453, "event": "trial_drive", "trial": 8, "vehicle": "truck"}
+{"t": 1796399673.467, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399680.488, "event": "tx_resume", "control": "forward"}
+{"t": 1796399681.458, "event": "trial_saved", "trial": 8, "truck_stopped": "yes"}
+{"t": 1796399685.523, "event": "sensor_near", "cm": 100, "stop_cm": 183}
+{"t": 1796399685.707, "event": "sensor_clear", "cm": null}
+{"t": 1796399685.776, "event": "sensor_near", "cm": 85, "stop_cm": 183}
+{"t": 1796399686.637, "event": "sensor_clear", "cm": null}
+{"t": 1796399686.784, "event": "sensor_near", "cm": 74, "stop_cm": 183}
+{"t": 1796399687.094, "event": "trial_start", "trial": 9, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399687.28, "event": "sensor_clear", "cm": null}
+{"t": 1796399687.546, "event": "sensor_near", "cm": 80, "stop_cm": 183}
+{"t": 1796399687.857, "event": "sensor_clear", "cm": null}
+{"t": 1796399689.106, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796399689.205, "event": "sensor_clear", "cm": null}
+{"t": 1796399690.073, "event": "sensor_near", "cm": 86, "stop_cm": 183}
+{"t": 1796399690.388, "event": "sensor_clear", "cm": null}
+{"t": 1796399690.474, "event": "sensor_near", "cm": 101, "stop_cm": 183}
+{"t": 1796399690.577, "event": "sensor_clear", "cm": null}
+{"t": 1796399690.847, "event": "sensor_near", "cm": 115, "stop_cm": 183}
+{"t": 1796399691.035, "event": "sensor_clear", "cm": null}
+{"t": 1796399691.078, "event": "camera_person", "frame_at": 1796399691.067, "infer_ms": 10, "conf": 0.48, "box_h": 0.991, "sensor_cm": null}
+{"t": 1796399691.109, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796399691.474, "event": "sensor_clear", "cm": null}
+{"t": 1796399691.855, "event": "sensor_near", "cm": 163, "stop_cm": 183}
+{"t": 1796399691.957, "event": "sensor_clear", "cm": null}
+{"t": 1796399697.099, "event": "trial_drive", "trial": 9, "vehicle": "truck"}
+{"t": 1796399701.697, "event": "camera_person", "frame_at": 1796399701.661, "infer_ms": 33, "conf": 0.88, "box_h": 0.799, "sensor_cm": null}
+{"t": 1796399701.73, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399704.827, "event": "tx_resume", "control": "forward"}
+{"t": 1796399705.119, "event": "trial_saved", "trial": 9, "truck_stopped": "yes"}
+{"t": 1796399705.436, "event": "camera_person", "frame_at": 1796399705.405, "infer_ms": 29, "conf": 0.57, "box_h": 0.918, "sensor_cm": null}
+{"t": 1796399707.272, "event": "camera_person", "frame_at": 1796399707.261, "infer_ms": 10, "conf": 0.72, "box_h": 0.979, "sensor_cm": null}
+{"t": 1796399707.644, "event": "sensor_near", "cm": 50, "stop_cm": 183}
+{"t": 1796399708.606, "event": "sensor_clear", "cm": null}
+{"t": 1796399713.906, "event": "sensor_near", "cm": 113, "stop_cm": 183}
+{"t": 1796399714.004, "event": "sensor_clear", "cm": null}
+{"t": 1796399720.676, "event": "sensor_near", "cm": 97, "stop_cm": 183}
+{"t": 1796399720.779, "event": "sensor_clear", "cm": null}
+{"t": 1796399723.094, "event": "trial_start", "trial": 10, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399723.515, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796399723.617, "event": "sensor_clear", "cm": null}
+{"t": 1796399724.162, "event": "sensor_near", "cm": 76, "stop_cm": 183}
+{"t": 1796399724.321, "event": "sensor_clear", "cm": null}
+{"t": 1796399724.698, "event": "sensor_near", "cm": 85, "stop_cm": 183}
+{"t": 1796399724.973, "event": "sensor_clear", "cm": null}
+{"t": 1796399725.255, "event": "sensor_near", "cm": 109, "stop_cm": 183}
+{"t": 1796399725.952, "event": "sensor_clear", "cm": null}
+{"t": 1796399726.038, "event": "sensor_near", "cm": 134, "stop_cm": 183}
+{"t": 1796399726.1, "event": "camera_person", "frame_at": 1796399726.088, "infer_ms": 11, "conf": 0.89, "box_h": 0.977, "sensor_cm": 134}
+{"t": 1796399726.132, "event": "sensor_clear", "cm": null}
+{"t": 1796399733.094, "event": "trial_drive", "trial": 10, "vehicle": "truck"}
+{"t": 1796399737.26, "event": "camera_person", "frame_at": 1796399737.229, "infer_ms": 29, "conf": 0.89, "box_h": 0.762, "sensor_cm": null}
+{"t": 1796399737.263, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399740.31, "event": "tx_resume", "control": "forward"}
+{"t": 1796399741.111, "event": "trial_saved", "trial": 10, "truck_stopped": "yes"}
+{"t": 1796399746.176, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796399746.278, "event": "camera_person", "frame_at": 1796399746.266, "infer_ms": 10, "conf": 0.76, "box_h": 0.964, "sensor_cm": 22}
+{"t": 1796399747.696, "event": "sensor_clear", "cm": null}
+{"t": 1796399748.317, "event": "trial_start", "trial": 11, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399748.658, "event": "sensor_near", "cm": 19, "stop_cm": 183}
+{"t": 1796399749.591, "event": "camera_person", "frame_at": 1796399749.58, "infer_ms": 10, "conf": 0.83, "box_h": 0.98, "sensor_cm": 41}
+{"t": 1796399750.108, "event": "sensor_clear", "cm": null}
+{"t": 1796399758.322, "event": "trial_drive", "trial": 11, "vehicle": "truck"}
+{"t": 1796399766.327, "event": "trial_saved", "trial": 11, "truck_stopped": "no"}
+{"t": 1796399769.667, "event": "camera_person", "frame_at": 1796399769.652, "infer_ms": 12, "conf": 0.9, "box_h": 0.762, "sensor_cm": null}
+{"t": 1796399771.336, "event": "sensor_near", "cm": 149, "stop_cm": 183}
+{"t": 1796399771.853, "event": "sensor_clear", "cm": null}
+{"t": 1796399771.926, "event": "sensor_near", "cm": 91, "stop_cm": 183}
+{"t": 1796399772.95, "event": "sensor_clear", "cm": null}
+{"t": 1796399773.126, "event": "sensor_near", "cm": 23, "stop_cm": 183}
+{"t": 1796399773.229, "event": "sensor_clear", "cm": null}
+{"t": 1796399773.569, "event": "sensor_near", "cm": 23, "stop_cm": 183}
+{"t": 1796399774.036, "event": "sensor_clear", "cm": null}
+{"t": 1796399775.013, "event": "trial_start", "trial": 12, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399775.592, "event": "sensor_near", "cm": 46, "stop_cm": 183}
+{"t": 1796399777.26, "event": "camera_person", "frame_at": 1796399777.249, "infer_ms": 10, "conf": 0.78, "box_h": 0.97, "sensor_cm": 84}
+{"t": 1796399777.3, "event": "sensor_clear", "cm": null}
+{"t": 1796399777.386, "event": "sensor_near", "cm": 89, "stop_cm": 183}
+{"t": 1796399777.566, "event": "sensor_clear", "cm": null}
+{"t": 1796399777.652, "event": "sensor_near", "cm": 96, "stop_cm": 183}
+{"t": 1796399778.168, "event": "sensor_clear", "cm": null}
+{"t": 1796399779.237, "event": "sensor_near", "cm": 163, "stop_cm": 183}
+{"t": 1796399779.331, "event": "sensor_clear", "cm": null}
+{"t": 1796399785.013, "event": "trial_drive", "trial": 12, "vehicle": "truck"}
+{"t": 1796399792.326, "event": "camera_person", "frame_at": 1796399792.291, "infer_ms": 31, "conf": 0.85, "box_h": 0.76, "sensor_cm": null}
+{"t": 1796399792.328, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399793.043, "event": "trial_saved", "trial": 12, "truck_stopped": "yes"}
+{"t": 1796399793.048, "event": "tx_released", "control": "idle"}
+{"t": 1796399794.256, "event": "sensor_near", "cm": 173, "stop_cm": 183}
+{"t": 1796399794.359, "event": "sensor_clear", "cm": null}
+{"t": 1796399794.916, "event": "sensor_near", "cm": 137, "stop_cm": 183}
+{"t": 1796399795.157, "event": "sensor_clear", "cm": null}
+{"t": 1796399795.337, "event": "sensor_near", "cm": 118, "stop_cm": 183}
+{"t": 1796399798.31, "event": "trial_start", "trial": 13, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399799.508, "event": "camera_person", "frame_at": 1796399799.497, "infer_ms": 10, "conf": 0.65, "box_h": 0.969, "sensor_cm": 52}
+{"t": 1796399801.104, "event": "sensor_clear", "cm": null}
+{"t": 1796399802.468, "event": "sensor_near", "cm": 133, "stop_cm": 183}
+{"t": 1796399802.571, "event": "sensor_clear", "cm": null}
+{"t": 1796399808.315, "event": "trial_drive", "trial": 13, "vehicle": "truck"}
+{"t": 1796399808.33, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399808.863, "event": "tx_resume", "control": "forward"}
+{"t": 1796399815.442, "event": "camera_person", "frame_at": 1796399815.406, "infer_ms": 32, "conf": 0.89, "box_h": 0.766, "sensor_cm": null}
+{"t": 1796399815.449, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399816.326, "event": "trial_saved", "trial": 13, "truck_stopped": "yes"}
+{"t": 1796399816.334, "event": "tx_released", "control": "idle"}
+{"t": 1796399817.311, "event": "sensor_near", "cm": 157, "stop_cm": 183}
+{"t": 1796399817.414, "event": "sensor_clear", "cm": null}
+{"t": 1796399817.684, "event": "sensor_near", "cm": 134, "stop_cm": 183}
+{"t": 1796399818.134, "event": "sensor_clear", "cm": null}
+{"t": 1796399818.2, "event": "sensor_near", "cm": 81, "stop_cm": 183}
+{"t": 1796399822.061, "event": "trial_start", "trial": 14, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399823.937, "event": "camera_person", "frame_at": 1796399823.927, "infer_ms": 9, "conf": 0.64, "box_h": 0.973, "sensor_cm": 39}
+{"t": 1796399825.486, "event": "sensor_clear", "cm": null}
+{"t": 1796399832.063, "event": "trial_drive", "trial": 14, "vehicle": "truck"}
+{"t": 1796399840.077, "event": "trial_saved", "trial": 14, "truck_stopped": "no"}
+{"t": 1796399844.744, "event": "sensor_near", "cm": 44, "stop_cm": 183}
+{"t": 1796399844.896, "event": "sensor_clear", "cm": null}
+{"t": 1796399845.039, "event": "sensor_near", "cm": 18, "stop_cm": 183}
+{"t": 1796399846.316, "event": "trial_start", "trial": 15, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399846.731, "event": "sensor_clear", "cm": null}
+{"t": 1796399846.8, "event": "sensor_near", "cm": 34, "stop_cm": 183}
+{"t": 1796399847.185, "event": "sensor_clear", "cm": null}
+{"t": 1796399847.267, "event": "sensor_near", "cm": 61, "stop_cm": 183}
+{"t": 1796399847.735, "event": "camera_person", "frame_at": 1796399847.721, "infer_ms": 12, "conf": 0.79, "box_h": 0.974, "sensor_cm": 57}
+{"t": 1796399849.315, "event": "sensor_clear", "cm": null}
+{"t": 1796399849.401, "event": "sensor_near", "cm": 101, "stop_cm": 183}
+{"t": 1796399849.573, "event": "sensor_clear", "cm": null}
+{"t": 1796399849.635, "event": "sensor_near", "cm": 110, "stop_cm": 183}
+{"t": 1796399850.167, "event": "sensor_clear", "cm": null}
+{"t": 1796399851.24, "event": "sensor_near", "cm": 156, "stop_cm": 183}
+{"t": 1796399851.334, "event": "sensor_clear", "cm": null}
+{"t": 1796399856.319, "event": "trial_drive", "trial": 15, "vehicle": "truck"}
+{"t": 1796399856.333, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399864.354, "event": "trial_saved", "trial": 15, "truck_stopped": "yes"}
+{"t": 1796399864.385, "event": "tx_released", "control": "idle"}
+{"t": 1796399867.533, "event": "sensor_near", "cm": 115, "stop_cm": 183}
+{"t": 1796399867.705, "event": "sensor_clear", "cm": null}
+{"t": 1796399867.766, "event": "sensor_near", "cm": 99, "stop_cm": 183}
+{"t": 1796399871.237, "event": "trial_start", "trial": 16, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399872.834, "event": "camera_person", "frame_at": 1796399872.82, "infer_ms": 13, "conf": 0.56, "box_h": 0.978, "sensor_cm": 54}
+{"t": 1796399873.668, "event": "sensor_clear", "cm": null}
+{"t": 1796399873.951, "event": "sensor_near", "cm": 102, "stop_cm": 183}
+{"t": 1796399874.14, "event": "sensor_clear", "cm": null}
+{"t": 1796399881.24, "event": "trial_drive", "trial": 16, "vehicle": "truck"}
+{"t": 1796399889.252, "event": "trial_saved", "trial": 16, "truck_stopped": "no"}
+{"t": 1796399890.325, "event": "camera_person", "frame_at": 1796399890.257, "infer_ms": 65, "conf": 0.84, "box_h": 0.795, "sensor_cm": null}
+{"t": 1796399891.935, "event": "sensor_near", "cm": 150, "stop_cm": 183}
+{"t": 1796399894.028, "event": "sensor_clear", "cm": null}
+{"t": 1796399894.11, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796399894.213, "event": "sensor_clear", "cm": null}
+{"t": 1796399894.979, "event": "sensor_near", "cm": 32, "stop_cm": 183}
+{"t": 1796399895.1, "event": "trial_start", "trial": 17, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399895.503, "event": "sensor_clear", "cm": null}
+{"t": 1796399895.876, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796399895.978, "event": "sensor_clear", "cm": null}
+{"t": 1796399896.06, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796399896.158, "event": "sensor_clear", "cm": null}
+{"t": 1796399896.404, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796399897.248, "event": "camera_person", "frame_at": 1796399897.236, "infer_ms": 10, "conf": 0.89, "box_h": 0.97, "sensor_cm": 58}
+{"t": 1796399898.337, "event": "sensor_clear", "cm": null}
+{"t": 1796399898.517, "event": "sensor_near", "cm": 106, "stop_cm": 183}
+{"t": 1796399898.62, "event": "sensor_clear", "cm": null}
+{"t": 1796399898.689, "event": "sensor_near", "cm": 114, "stop_cm": 183}
+{"t": 1796399898.792, "event": "sensor_clear", "cm": null}
+{"t": 1796399898.865, "event": "sensor_near", "cm": 120, "stop_cm": 183}
+{"t": 1796399898.968, "event": "sensor_clear", "cm": null}
+{"t": 1796399905.105, "event": "trial_drive", "trial": 17, "vehicle": "truck"}
+{"t": 1796399905.118, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399913.133, "event": "trial_saved", "trial": 17, "truck_stopped": "yes"}
+{"t": 1796399913.138, "event": "tx_released", "control": "idle"}
+{"t": 1796399914.018, "event": "camera_person", "frame_at": 1796399913.988, "infer_ms": 28, "conf": 0.87, "box_h": 0.759, "sensor_cm": null}
+{"t": 1796399917.423, "event": "camera_person", "frame_at": 1796399917.409, "infer_ms": 12, "conf": 0.89, "box_h": 0.784, "sensor_cm": null}
+{"t": 1796399919.61, "event": "sensor_near", "cm": 151, "stop_cm": 183}
+{"t": 1796399919.877, "event": "sensor_clear", "cm": null}
+{"t": 1796399920.356, "event": "sensor_near", "cm": 126, "stop_cm": 183}
+{"t": 1796399921.142, "event": "sensor_clear", "cm": null}
+{"t": 1796399921.29, "event": "sensor_near", "cm": 64, "stop_cm": 183}
+{"t": 1796399923.902, "event": "trial_start", "trial": 18, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399926.636, "event": "camera_person", "frame_at": 1796399926.626, "infer_ms": 9, "conf": 0.85, "box_h": 0.972, "sensor_cm": 103}
+{"t": 1796399926.88, "event": "sensor_clear", "cm": null}
+{"t": 1796399927.237, "event": "sensor_near", "cm": 129, "stop_cm": 183}
+{"t": 1796399927.491, "event": "sensor_clear", "cm": null}
+{"t": 1796399933.907, "event": "trial_drive", "trial": 18, "vehicle": "truck"}
+{"t": 1796399934.864, "event": "camera_person", "frame_at": 1796399934.832, "infer_ms": 29, "conf": 0.85, "box_h": 0.757, "sensor_cm": null}
+{"t": 1796399934.896, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399941.917, "event": "trial_saved", "trial": 18, "truck_stopped": "yes"}
+{"t": 1796399941.925, "event": "tx_released", "control": "idle"}
+{"t": 1796399951.274, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796399953.418, "event": "trial_start", "trial": 19, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399954.035, "event": "sensor_clear", "cm": null}
+{"t": 1796399954.109, "event": "sensor_near", "cm": 45, "stop_cm": 183}
+{"t": 1796399955.093, "event": "camera_person", "frame_at": 1796399955.081, "infer_ms": 10, "conf": 0.43, "box_h": 0.971, "sensor_cm": 62}
+{"t": 1796399955.501, "event": "sensor_clear", "cm": null}
+{"t": 1796399955.575, "event": "sensor_near", "cm": 88, "stop_cm": 183}
+{"t": 1796399955.756, "event": "sensor_clear", "cm": null}
+{"t": 1796399955.841, "event": "sensor_near", "cm": 102, "stop_cm": 183}
+{"t": 1796399955.944, "event": "sensor_clear", "cm": null}
+{"t": 1796399956.325, "event": "sensor_near", "cm": 125, "stop_cm": 183}
+{"t": 1796399956.427, "event": "sensor_clear", "cm": null}
+{"t": 1796399963.423, "event": "trial_drive", "trial": 19, "vehicle": "truck"}
+{"t": 1796399971.436, "event": "trial_saved", "trial": 19, "truck_stopped": "no"}
+{"t": 1796399972.232, "event": "camera_person", "frame_at": 1796399972.196, "infer_ms": 33, "conf": 0.86, "box_h": 0.796, "sensor_cm": null}
+{"t": 1796399973.318, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796399973.625, "event": "sensor_clear", "cm": null}
+{"t": 1796399973.809, "event": "sensor_near", "cm": 118, "stop_cm": 183}
+{"t": 1796399974.956, "event": "sensor_clear", "cm": null}
+{"t": 1796399975.235, "event": "sensor_near", "cm": 35, "stop_cm": 183}
+{"t": 1796399975.538, "event": "trial_start", "trial": 20, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796399976.263, "event": "sensor_clear", "cm": null}
+{"t": 1796399976.443, "event": "sensor_near", "cm": 34, "stop_cm": 183}
+{"t": 1796399977.727, "event": "camera_person", "frame_at": 1796399977.716, "infer_ms": 10, "conf": 0.79, "box_h": 0.969, "sensor_cm": 49}
+{"t": 1796399978.532, "event": "sensor_clear", "cm": null}
+{"t": 1796399978.802, "event": "sensor_near", "cm": 72, "stop_cm": 183}
+{"t": 1796399978.896, "event": "sensor_clear", "cm": null}
+{"t": 1796399979.179, "event": "sensor_near", "cm": 88, "stop_cm": 183}
+{"t": 1796399979.683, "event": "sensor_clear", "cm": null}
+{"t": 1796399979.752, "event": "sensor_near", "cm": 103, "stop_cm": 183}
+{"t": 1796399979.941, "event": "sensor_clear", "cm": null}
+{"t": 1796399980.322, "event": "sensor_near", "cm": 126, "stop_cm": 183}
+{"t": 1796399980.42, "event": "sensor_clear", "cm": null}
+{"t": 1796399982.267, "event": "sensor_near", "cm": 153, "stop_cm": 183}
+{"t": 1796399982.361, "event": "sensor_clear", "cm": null}
+{"t": 1796399982.554, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796399982.648, "event": "sensor_clear", "cm": null}
+{"t": 1796399983.918, "event": "sensor_near", "cm": 155, "stop_cm": 183}
+{"t": 1796399984.18, "event": "sensor_clear", "cm": null}
+{"t": 1796399984.561, "event": "sensor_near", "cm": 158, "stop_cm": 183}
+{"t": 1796399984.749, "event": "sensor_clear", "cm": null}
+{"t": 1796399985.541, "event": "trial_drive", "trial": 20, "vehicle": "truck"}
+{"t": 1796399985.56, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399989.223, "event": "tx_resume", "control": "forward"}
+{"t": 1796399993.438, "event": "camera_person", "frame_at": 1796399993.408, "infer_ms": 28, "conf": 0.83, "box_h": 0.757, "sensor_cm": null}
+{"t": 1796399993.45, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796399993.57, "event": "trial_saved", "trial": 20, "truck_stopped": "yes"}
+{"t": 1796399993.581, "event": "tx_released", "control": "idle"}
+{"t": 1796399996.147, "event": "sensor_near", "cm": 135, "stop_cm": 183}
+{"t": 1796400000.353, "event": "trial_start", "trial": 21, "auto_drive": true, "lead_s": 10.0}
+{"t": 1796400002.426, "event": "camera_person", "frame_at": 1796400002.412, "infer_ms": 13, "conf": 0.48, "box_h": 0.974, "sensor_cm": 53}
+{"t": 1796400003.766, "event": "sensor_clear", "cm": null}
+{"t": 1796400004.814, "event": "sensor_near", "cm": 120, "stop_cm": 183}
+{"t": 1796400004.912, "event": "sensor_clear", "cm": null}
+{"t": 1796400010.353, "event": "trial_drive", "trial": 21, "vehicle": "truck"}
+{"t": 1796400010.368, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796400015.341, "event": "tx_resume", "control": "forward"}
+{"t": 1796400017.776, "event": "camera_person", "frame_at": 1796400017.747, "infer_ms": 26, "conf": 0.83, "box_h": 0.768, "sensor_cm": null}
+{"t": 1796400017.782, "event": "tx_idle", "control": "forward", "sensor": false, "camera": true}
+{"t": 1796400018.363, "event": "trial_saved", "trial": 21, "truck_stopped": "yes"}
+{"t": 1796400018.372, "event": "tx_released", "control": "idle"}
+{"t": 1796400019.944, "event": "sensor_near", "cm": 138, "stop_cm": 183}
+{"t": 1796400020.411, "event": "sensor_clear", "cm": null}
+{"t": 1796400020.497, "event": "sensor_near", "cm": 91, "stop_cm": 183}
+{"t": 1796400022.565, "event": "sensor_clear", "cm": null}
+{"t": 1796400022.622, "event": "sensor_near", "cm": 18, "stop_cm": 183}
+{"t": 1796400022.983, "event": "sensor_clear", "cm": null}
+{"t": 1796400023.945, "event": "sensor_near", "cm": 20, "stop_cm": 183}
+{"t": 1796400024.207, "event": "sensor_clear", "cm": null}
+{"t": 1796400024.351, "event": "sensor_near", "cm": 20, "stop_cm": 183}
+{"t": 1796400024.535, "event": "sensor_clear", "cm": null}
+{"t": 1796400024.592, "event": "sensor_near", "cm": 19, "stop_cm": 183}
+{"t": 1796400024.859, "event": "sensor_clear", "cm": null}
+{"t": 1796400025.035, "event": "sensor_near", "cm": 23, "stop_cm": 183}
+{"t": 1796400025.137, "event": "sensor_clear", "cm": null}
+{"t": 1796400095.424, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400095.527, "event": "sensor_clear", "cm": null}
+{"t": 1796400095.707, "event": "sensor_near", "cm": 41, "stop_cm": 183}
+{"t": 1796400096.432, "event": "sensor_clear", "cm": null}
+{"t": 1796400096.579, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796400096.928, "event": "sensor_clear", "cm": null}
+{"t": 1796400096.989, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796400097.206, "event": "sensor_clear", "cm": null}
+{"t": 1796400097.276, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796400097.37, "event": "sensor_clear", "cm": null}
+{"t": 1796400097.393, "event": "camera_person", "frame_at": 1796400097.379, "infer_ms": 13, "conf": 0.51, "box_h": 0.98, "sensor_cm": null}
+{"t": 1796400097.616, "event": "sensor_near", "cm": 38, "stop_cm": 183}
+{"t": 1796400098.545, "event": "sensor_clear", "cm": null}
+{"t": 1796400098.689, "event": "sensor_near", "cm": 38, "stop_cm": 183}
+{"t": 1796400099.225, "event": "sensor_clear", "cm": null}
+{"t": 1796400099.401, "event": "sensor_near", "cm": 38, "stop_cm": 183}
+{"t": 1796400099.618, "event": "sensor_clear", "cm": null}
+{"t": 1796400099.7, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796400099.913, "event": "sensor_clear", "cm": null}
+{"t": 1796400099.963, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796400100.114, "event": "sensor_clear", "cm": null}
+{"t": 1796400100.454, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796400100.487, "event": "camera_person", "frame_at": 1796400100.476, "infer_ms": 10, "conf": 0.49, "box_h": 0.981, "sensor_cm": 37}
+{"t": 1796400101.269, "event": "sensor_clear", "cm": null}
+{"t": 1796400101.445, "event": "sensor_near", "cm": 43, "stop_cm": 183}
+{"t": 1796400101.609, "event": "sensor_clear", "cm": null}
+{"t": 1796400101.777, "event": "sensor_near", "cm": 50, "stop_cm": 183}
+{"t": 1796400101.879, "event": "sensor_clear", "cm": null}
+{"t": 1796400102.027, "event": "sensor_near", "cm": 51, "stop_cm": 183}
+{"t": 1796400102.125, "event": "sensor_clear", "cm": null}
+{"t": 1796400103.469, "event": "sensor_near", "cm": 19, "stop_cm": 183}
+{"t": 1796400114.912, "event": "sensor_clear", "cm": null}
+{"t": 1796400180.966, "event": "sensor_near", "cm": 66, "stop_cm": 183}
+{"t": 1796400181.208, "event": "sensor_clear", "cm": null}
+{"t": 1796400181.388, "event": "sensor_near", "cm": 65, "stop_cm": 183}
+{"t": 1796400182.531, "event": "sensor_clear", "cm": null}
+{"t": 1796400192.746, "event": "sensor_near", "cm": 94, "stop_cm": 183}
+{"t": 1796400192.848, "event": "sensor_clear", "cm": null}
+{"t": 1796400193.221, "event": "sensor_near", "cm": 76, "stop_cm": 183}
+{"t": 1796400193.839, "event": "sensor_clear", "cm": null}
+{"t": 1796400193.897, "event": "sensor_near", "cm": 73, "stop_cm": 183}
+{"t": 1796400194.081, "event": "sensor_clear", "cm": null}
+{"t": 1796400194.151, "event": "sensor_near", "cm": 68, "stop_cm": 183}
+{"t": 1796400194.693, "event": "camera_person", "frame_at": 1796400194.678, "infer_ms": 13, "conf": 0.62, "box_h": 0.974, "sensor_cm": 68}
+{"t": 1796400196.293, "event": "sensor_clear", "cm": null}
+{"t": 1796400196.657, "event": "sensor_near", "cm": 75, "stop_cm": 183}
+{"t": 1796400196.829, "event": "sensor_clear", "cm": null}
+{"t": 1796400197.083, "event": "sensor_near", "cm": 84, "stop_cm": 183}
+{"t": 1796400197.485, "event": "sensor_clear", "cm": null}
+{"t": 1796400274.294, "event": "sensor_near", "cm": 73, "stop_cm": 183}
+{"t": 1796400275.039, "event": "sensor_clear", "cm": null}
+{"t": 1796400275.318, "event": "sensor_near", "cm": 74, "stop_cm": 183}
+{"t": 1796400275.416, "event": "sensor_clear", "cm": null}
+{"t": 1796400275.469, "event": "sensor_near", "cm": 73, "stop_cm": 183}
+{"t": 1796400289.121, "event": "sensor_clear", "cm": null}
+{"t": 1796400289.301, "event": "sensor_near", "cm": 75, "stop_cm": 183}
+{"t": 1796400289.793, "event": "sensor_clear", "cm": null}
+{"t": 1796400290.731, "event": "sensor_near", "cm": 74, "stop_cm": 183}
+{"t": 1796400290.972, "event": "sensor_clear", "cm": null}
+{"t": 1796400292.221, "event": "sensor_near", "cm": 76, "stop_cm": 183}
+{"t": 1796400292.406, "event": "sensor_clear", "cm": null}
+{"t": 1796400292.783, "event": "sensor_near", "cm": 60, "stop_cm": 183}
+{"t": 1796400293.512, "event": "sensor_clear", "cm": null}
+{"t": 1796400294.073, "event": "sensor_near", "cm": 46, "stop_cm": 183}
+{"t": 1796400294.339, "event": "sensor_clear", "cm": null}
+{"t": 1796400310.751, "event": "sensor_near", "cm": 60, "stop_cm": 183}
+{"t": 1796400310.845, "event": "sensor_clear", "cm": null}
+{"t": 1796400311.206, "event": "sensor_near", "cm": 43, "stop_cm": 183}
+{"t": 1796400311.308, "event": "sensor_clear", "cm": null}
+{"t": 1796400311.488, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400311.754, "event": "sensor_clear", "cm": null}
+{"t": 1796400312.131, "event": "sensor_near", "cm": 52, "stop_cm": 183}
+{"t": 1796400312.815, "event": "sensor_clear", "cm": null}
+{"t": 1796400314.474, "event": "sensor_near", "cm": 63, "stop_cm": 183}
+{"t": 1796400314.576, "event": "sensor_clear", "cm": null}
+{"t": 1796400315.121, "event": "sensor_near", "cm": 79, "stop_cm": 183}
+{"t": 1796400315.449, "event": "sensor_clear", "cm": null}
+{"t": 1796400316.616, "event": "sensor_near", "cm": 100, "stop_cm": 183}
+{"t": 1796400317.009, "event": "sensor_clear", "cm": null}
+{"t": 1796400317.079, "event": "sensor_near", "cm": 104, "stop_cm": 183}
+{"t": 1796400317.267, "event": "sensor_clear", "cm": null}
+{"t": 1796400317.354, "event": "sensor_near", "cm": 115, "stop_cm": 183}
+{"t": 1796400317.448, "event": "sensor_clear", "cm": null}
+{"t": 1796400317.64, "event": "sensor_near", "cm": 135, "stop_cm": 183}
+{"t": 1796400317.734, "event": "sensor_clear", "cm": null}
+{"t": 1796400317.927, "event": "sensor_near", "cm": 182, "stop_cm": 183}
+{"t": 1796400317.941, "event": "camera_person", "frame_at": 1796400317.928, "infer_ms": 12, "conf": 0.63, "box_h": 0.975, "sensor_cm": 182}
+{"t": 1796400318.021, "event": "sensor_clear", "cm": null}
+{"t": 1796400320.595, "event": "camera_person", "frame_at": 1796400320.58, "infer_ms": 13, "conf": 0.5, "box_h": 0.979, "sensor_cm": null}
+{"t": 1796400325.48, "event": "sensor_near", "cm": 139, "stop_cm": 183}
+{"t": 1796400325.582, "event": "sensor_clear", "cm": null}
+{"t": 1796400325.766, "event": "sensor_near", "cm": 140, "stop_cm": 183}
+{"t": 1796400325.955, "event": "sensor_clear", "cm": null}
+{"t": 1796400326.028, "event": "sensor_near", "cm": 120, "stop_cm": 183}
+{"t": 1796400326.127, "event": "sensor_clear", "cm": null}
+{"t": 1796400326.2, "event": "sensor_near", "cm": 97, "stop_cm": 183}
+{"t": 1796400328.397, "event": "camera_person", "frame_at": 1796400328.382, "infer_ms": 13, "conf": 0.4, "box_h": 0.974, "sensor_cm": 37}
+{"t": 1796400328.736, "event": "sensor_clear", "cm": null}
+{"t": 1796400329.703, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400329.866, "event": "sensor_clear", "cm": null}
+{"t": 1796400334.081, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400334.265, "event": "sensor_clear", "cm": null}
+{"t": 1796400334.642, "event": "sensor_near", "cm": 50, "stop_cm": 183}
+{"t": 1796400335.023, "event": "sensor_clear", "cm": null}
+{"t": 1796400335.105, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796400335.404, "event": "sensor_clear", "cm": null}
+{"t": 1796400335.453, "event": "sensor_near", "cm": 36, "stop_cm": 183}
+{"t": 1796400335.605, "event": "sensor_clear", "cm": null}
+{"t": 1796400335.781, "event": "sensor_near", "cm": 43, "stop_cm": 183}
+{"t": 1796400336.534, "event": "sensor_clear", "cm": null}
+{"t": 1796400336.711, "event": "sensor_near", "cm": 37, "stop_cm": 183}
+{"t": 1796400337.046, "event": "sensor_clear", "cm": null}
+{"t": 1796400337.419, "event": "sensor_near", "cm": 44, "stop_cm": 183}
+{"t": 1796400338.562, "event": "sensor_clear", "cm": null}
+{"t": 1796400339.234, "event": "sensor_near", "cm": 39, "stop_cm": 183}
+{"t": 1796400339.483, "event": "sensor_clear", "cm": null}
+{"t": 1796400339.938, "event": "sensor_near", "cm": 35, "stop_cm": 183}
+{"t": 1796400344.645, "event": "camera_person", "frame_at": 1796400344.631, "infer_ms": 12, "conf": 0.51, "box_h": 0.976, "sensor_cm": 32}
+{"t": 1796400345.123, "event": "sensor_clear", "cm": null}
+{"t": 1796400346.09, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400346.192, "event": "sensor_clear", "cm": null}
+{"t": 1796400346.536, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400346.745, "event": "sensor_clear", "cm": null}
+{"t": 1796400351.644, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400351.812, "event": "sensor_clear", "cm": null}
+{"t": 1796400351.894, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400352.213, "event": "sensor_clear", "cm": null}
+{"t": 1796400352.561, "event": "sensor_near", "cm": 53, "stop_cm": 183}
+{"t": 1796400352.725, "event": "sensor_clear", "cm": null}
+{"t": 1796400352.893, "event": "sensor_near", "cm": 57, "stop_cm": 183}
+{"t": 1796400353.11, "event": "sensor_clear", "cm": null}
+{"t": 1796400353.196, "event": "sensor_near", "cm": 60, "stop_cm": 183}
+{"t": 1796400353.462, "event": "sensor_clear", "cm": null}
+{"t": 1796400353.643, "event": "sensor_near", "cm": 48, "stop_cm": 183}
+{"t": 1796400354.663, "event": "camera_person", "frame_at": 1796400354.649, "infer_ms": 11, "conf": 0.5, "box_h": 0.98, "sensor_cm": 67}
+{"t": 1796400354.687, "event": "sensor_clear", "cm": null}
+{"t": 1796400354.753, "event": "sensor_near", "cm": 74, "stop_cm": 183}
+{"t": 1796400354.994, "event": "sensor_clear", "cm": null}
+{"t": 1796400358.525, "event": "sensor_near", "cm": 181, "stop_cm": 183}
+{"t": 1796400358.627, "event": "sensor_clear", "cm": null}
+{"t": 1796400358.812, "event": "sensor_near", "cm": 157, "stop_cm": 183}
+{"t": 1796400360.311, "event": "sensor_clear", "cm": null}
+{"t": 1796400361.658, "event": "sensor_near", "cm": 58, "stop_cm": 183}
+{"t": 1796400361.756, "event": "sensor_clear", "cm": null}
+{"t": 1796400361.81, "event": "sensor_near", "cm": 66, "stop_cm": 183}
+{"t": 1796400362.556, "event": "camera_person", "frame_at": 1796400362.543, "infer_ms": 12, "conf": 0.63, "box_h": 0.961, "sensor_cm": 70}
+{"t": 1796400362.916, "event": "sensor_clear", "cm": null}

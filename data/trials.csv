@@ -1,1 +1,6 @@
 trial,date,time,distance_ft,lighting,target,camera_detected,camera_first_s,camera_conf,camera_box_h,camera_seen_any_distance,ultrasonic_detected,ultrasonic_first_s,ultrasonic_cm,ultrasonic_min_cm,blocked_at_start,auto_drive,truck_driving,truck_stopped,stopped_by,stop_at_s,mac_reaction_ms,time_to_stop_s,stop_cm,camera_cal_cm,safety_stop_on,camera_stop_on,notes
+1,2026-12-04,10:51:30,5,room,person_standing,yes,4.46,0.92,0.953,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
+3,2026-12-04,10:52:20,5,room,person_standing,yes,4.54,0.93,0.981,yes,yes,5.99,69,44,no,yes,yes,yes,camera,4.54,3,,183,183,yes,yes,
+5,2026-12-04,10:53:07,3,room,person_walking,yes,3.85,0.91,0.987,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
+8,2026-12-04,10:54:33,3,room,person_standing,yes,0.03,0.94,0.991,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes, second person (grey hoodie) stood on the mark
+17,2026-12-04,10:58:25,3,room,person_standing,yes,0.21,0.92,0.9,yes,no,,,,yes,yes,yes,yes,camera,0.01,,,183,183,yes,yes,
