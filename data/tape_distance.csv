@@ -1,0 +1,4 @@
+date,time,label,samples,echoes,median_cm,min_cm,max_cm,median_ft,people_max,box_h,box_top,box_bottom
+2026-12-16,09:12:02,INVALID (stood in front of both strips),114,107,87,80,97,2.85,3,0.973,0.004,0.978
+2026-12-16,09:12:32,near strip (cue said far),114,114,142.0,140,143,4.66,2,0.274,0.0,0.274
+2026-12-16,09:13:02,far strip,114,16,167.0,165,167,5.48,1,0.676,0.066,0.742

@@ -1,0 +1,68 @@
+:root { --asphalt:#1B2126; --concrete:#F3F1EA; --panel:#E4E1D6; --orange:#F26B1D; --rust:#B0430A; --tape:#2A64A8; --ink:#3C464E; --fog:#C9CFD3; }
+body { font-family:'Barlow', Arial, sans-serif; }
+section { padding:128px; display:flex; flex-direction:column; box-sizing:border-box; }
+h1, h2, h3 { font-family:'Barlow Condensed', Arial, sans-serif; }
+.light { background:#F3F1EA; color:#3C464E; }
+.dark { background:#1B2126; color:#C9CFD3; }
+h1 { font-size:168px; line-height:0.95; font-weight:700; letter-spacing:-2px; color:#F3F1EA; }
+h2 { font-size:80px; line-height:1.05; font-weight:700; letter-spacing:-0.5px; }
+.light h2, .light h3 { color:#1B2126; }
+.dark h2, .dark h3 { color:#F3F1EA; }
+h3 { font-size:44px; line-height:1.1; font-weight:600; }
+p { font-size:32px; line-height:1.4; }
+.lead { font-size:32px; line-height:1.4; margin-top:24px; width:1400px; }
+h1 + .lead { margin-top:40px; }
+.small { font-size:24px; line-height:1.4; }
+.source { font-size:24px; line-height:1.3; }
+.light .source { color:#5C666D; }
+.dark .source { color:#9DA7AE; }
+.push { margin-top:auto; }
+
+/* distance scale: 208px per foot, 8 ft across */
+.scale { position:relative; width:1664px; height:230px; }
+.zone { position:absolute; left:0; top:0; width:1248px; height:104px; background:#F26B1D; }
+.free { position:absolute; left:1248px; top:0; width:416px; height:104px; background:#39434B; }
+.scale .zonetext { position:absolute; left:32px; top:28px; width:1100px; font-family:'Barlow Condensed', Arial, sans-serif; font-size:44px; line-height:48px; font-weight:700; color:#1B2126; }
+.scale .freetext { position:absolute; left:1280px; top:28px; width:370px; font-family:'Barlow Condensed', Arial, sans-serif; font-size:44px; line-height:48px; font-weight:600; color:#F3F1EA; }
+.tick { position:absolute; top:120px; width:12px; height:40px; background:#6FA3DC; }
+.scale .ft { position:absolute; top:172px; width:140px; font-size:32px; line-height:40px; font-weight:500; color:#C9CFD3; }
+
+/* two columns */
+.two { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:64px; }
+.block { padding:64px 48px; display:flex; flex-direction:column; gap:32px; }
+.block.stop { background:#F26B1D; }
+.block.go { background:#E4E1D6; }
+.block.stop h3, .block.stop p { color:#1B2126; }
+.block .big { font-family:'Barlow Condensed', Arial, sans-serif; font-size:80px; line-height:1.05; font-weight:700; color:#1B2126; }
+
+/* flow diagram */
+.node { position:absolute; width:350px; box-sizing:border-box; padding:28px; background:#E4E1D6; display:flex; flex-direction:column; gap:12px; }
+.node p { font-size:28px; line-height:1.35; }
+.node.hot { background:#F26B1D; }
+.node.hot h3, .node.hot p { color:#1B2126; }
+x-connector { color:#1B2126; border-width:4px; }
+
+/* photo checks */
+.shots { display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px; margin-top:40px; }
+.shot { display:flex; flex-direction:row; gap:24px; }
+.shot img { width:270px; height:480px; object-fit:cover; }
+.shot .words { display:flex; flex-direction:column; gap:12px; width:236px; }
+.shot .dist { font-family:'Barlow Condensed', Arial, sans-serif; font-size:80px; line-height:1; font-weight:700; color:#1B2126; }
+.verdict { font-family:'Barlow Condensed', Arial, sans-serif; font-size:44px; line-height:1.05; font-weight:700; }
+.shot .verdict.stops { color:#B0430A; }
+.shot .verdict.goes { color:#2A64A8; }
+
+/* tables */
+table { font-size:32px; color:#3C464E; margin-top:48px; width:1664px; }
+th { color:#1B2126; font-weight:600; text-align:left; padding:20px 20px; }
+td { text-align:left; padding:20px 20px; }
+
+/* numbers */
+.nums { display:grid; grid-template-columns:1fr 1fr; gap:64px; margin-top:72px; }
+.num { display:flex; flex-direction:column; gap:16px; border-top:8px solid #F26B1D; padding-top:32px; }
+.num .value { font-family:'Barlow Condensed', Arial, sans-serif; font-size:168px; line-height:0.95; font-weight:700; color:#F3F1EA; }
+
+/* demo steps */
+.steps { display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px; margin-top:56px; }
+.step { display:flex; flex-direction:column; gap:12px; border-top:8px solid #6FA3DC; padding-top:24px; }
+.step.halt { border-top:8px solid #F26B1D; }

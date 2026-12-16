@@ -23,3 +23,6 @@ trial,date,time,distance_ft,lighting,target,camera_detected,camera_first_s,camer
 22,2026-12-04,11:39:13,5,room,chair,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"object placed, nobody in view; camera tilted down (floor only)"
 23,2026-12-04,12:01:21,3,room,person_standing,yes,5.55,0.88,0.984,yes,no,,,,no,yes,yes,yes,camera,5.56,9,,183,183,yes,yes,NOT A REAL TRIAL: T pressed by accident during the demo
 24,2026-12-04,12:02:50,5,room,person_standing,no,,,,no,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,NOT A REAL TRIAL: T pressed by accident during the demo
+25,2026-12-16,09:49:13,3,room,person_standing,yes,3.07,0.93,0.991,yes,yes,1.98,119,111,yes,yes,yes,yes,sensor,0.07,,,183,183,yes,yes,"distance label wrong: person at the right edge, then in the middle; stop and go until then steady stop"
+26,2026-12-16,09:49:37,1,room,person_walking,yes,0.24,0.89,0.857,yes,no,,,,yes,yes,yes,yes,camera,0.03,,,183,183,yes,yes,"distance label wrong: person stood by the 6 ft strip, then walked off (truck drove again)"
+27,2026-12-16,11:08:44,3,room,person_walking,no,,,,yes,no,,,,no,yes,yes,no,,,,,183,183,yes,yes,"distance label wrong: people sitting in chairs around and behind the 6 ft strip; camera saw a person but judged them too far, truck did not stop"

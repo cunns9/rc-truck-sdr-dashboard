@@ -177,6 +177,41 @@ Run the dashboard: `python3 server.py` then open http://localhost:8642
   time while the camera didn't recognise a person (torso only): the two sensors cover each
   other's blind spots.
 
+## 2026-12-16: presentation day, recalibrated, 8-slide deck
+- Set up for the presentation. The HC-SR04 wires had come off the Mega and were put back
+  (VCC->5V, GND->GND, Trig->9, Echo->10). HackRF, Mega and ESP32-CAM all online.
+- Three blue tape strips. By the sensor with a flat chart: near strip 142 cm (4.7 ft, 114 of 114
+  echoes), middle strip 167 cm (5.5 ft, only 16 of 114 echoes), farthest strip about 6 ft. Set from
+  sensor readings, **not tape-measured** (`tape_distance.py`, `data/tape_distance.csv`).
+- **Camera recalibrated 09:20 on the 6 ft strip:** `min_box_h` 0.819 (it holds at 0.778 and up).
+  The first try failed because a second person was in view.
+
+  | Check (about 5 s each) | Box height | Camera stop on | Sensor echoes |
+  |---|---|---|---|
+  | 5 ft | 0.97 | 100% | 17% |
+  | 6 ft | 0.82 | 100% | 0% |
+  | 7 ft (redo 09:22) | 0.74 | 0% | 0% |
+  | Nobody | - | 0% | 0% |
+
+  The first 7 ft check (09:21:18) is invalid: the person was still on the 6 ft strip.
+- **Truck drives (trials 25-27), from the log and photos.** The log shows the packets sent, not the
+  wheels, and the distances in `trials.csv` don't match where people stood, so don't count these as
+  distance trials.
+  - 25 (09:49:13): stop and go while the person was at the edge of the picture, then a steady stop
+    once they were in the middle.
+  - 26 (09:49:37): held while a person stood in front, drove again after they walked off.
+  - 27 (11:08:44): **did not stop.** People were sitting in chairs around and behind the 6 ft strip.
+    The camera saw a person but judged them too far away, and the sensor gave no close reading.
+    Likely reason: range is judged by how tall a person looks, so someone sitting looks farther
+    away than they are. Needs a proper test, sitting and crouching, at measured distances.
+  - The photos of trials 25 and 26 are kept on the Mac only, because they show the faces of people
+    who were watching.
+- New tools: `calibrate_voice.py` (talks you through calibrating and the 5/6/7 ft checks),
+  `tape_distance.py` (distance of a floor mark by sensor).
+- Slides, speaker notes and how to rebuild them: [presentation/](presentation/README.md).
+- Still open: everything in NEXT_CLASS.md from the 2026-12-09 plan (80 trials, speed test, slow-motion
+  stop video, loader re-capture, fail-safe decision), and close checks at 1 and 3 ft.
+
 ## Open issues / next steps
 1. **Mac networking:** the Mac is on the lab WiFi (Ethernet inactive). Joining TruckCam
    would cut its internet. Options: plug Ethernet back in (preferred), put the camera on

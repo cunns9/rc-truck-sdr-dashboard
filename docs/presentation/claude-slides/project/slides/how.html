@@ -1,0 +1,19 @@
+<section id="how" class="light">
+<h2>How a stop happens</h2>
+<p class="lead">Either sensor can stop the truck by itself.</p>
+<div class="node" style="left:128px;top:340px;height:232px"><h3>Camera</h3><p>Finds people and judges how close they are</p></div>
+<div class="node" style="left:128px;top:620px;height:232px"><h3>Ultrasonic sensor</h3><p>Measures distance with sound echoes</p></div>
+<div class="node" style="left:566px;top:480px;height:232px"><h3>Laptop</h3><p>Is anyone within 6&#160;ft?</p></div>
+<div class="node" style="left:1004px;top:480px;height:232px"><h3>Radio</h3><p>Sends “idle” in place of “forward”</p></div>
+<div class="node hot" style="left:1442px;top:480px;height:232px"><h3>Truck stops</h3><p>It drives again once the space is clear</p></div>
+<x-connector x1="478" y1="456" x2="566" y2="556" head="end" route="elbow"></x-connector>
+<x-connector x1="478" y1="736" x2="566" y2="636" head="end" route="elbow"></x-connector>
+<x-connector x1="916" y1="596" x2="1004" y2="596" head="end"></x-connector>
+<x-connector x1="1354" y1="596" x2="1442" y2="596" head="end"></x-connector>
+<p class="source" style="position:absolute;left:128px;top:904px;width:1664px">Parts: ESP32-CAM camera, HC-SR04 sensor on an Elegoo Mega, HackRF One radio. Person detection: YOLO11n.</p>
+<aside>Walk left to right. The camera sends about five pictures a second to the laptop. A detection model called YOLO looks for people in each one. The ultrasonic sensor sends a distance reading many times a second.
+
+If either one says somebody is within 6 feet, the laptop swaps the “forward” radio packet for an “idle” packet, and the wheels stop.
+
+If asked why we use a radio: we can’t get into the toy’s electronics, so the HackRF copies its remote. On a real machine the stop would go straight into the machine’s controller.</aside>
+</section>

@@ -1,0 +1,18 @@
+<section id="speed" class="dark">
+<h2>How fast it decides</h2>
+<p class="lead">Typical time from the laptop getting the information to the stop command going out.</p>
+<div class="nums">
+<div class="num"><p class="value">52 ms</p><h3>Camera</h3><p>Half of 36 logged stops were faster than this. Finding the person in the picture takes about 30 ms of it.</p></div>
+<div class="num"><p class="value">15 ms</p><h3>Ultrasonic sensor</h3><p>Half of 93 logged stops were faster than this. It’s quicker because there is no picture to analyze.</p></div>
+</div>
+<p class="source push">Dashboard log, December 4, 2026. Doesn’t include the camera sending its picture (about 0.2 s) or the wheels slowing down, which we haven’t measured.</p>
+<aside>A millisecond is a thousandth of a second, so 52 milliseconds is about a twentieth of a second.
+
+Be clear about what this covers. It starts when the laptop has the picture and ends when the stop command goes out. Getting a picture from the camera takes about 0.2 seconds first. Our estimate for the whole chain, from stepping into range to the stop command, is 0.3 to 0.5 seconds. That is an estimate, not a measurement.
+
+These are middle values. Some logged camera stops took half a second or more, and we haven’t worked out why yet.
+
+We have not measured how long the wheels take to stop, or the truck’s speed, so don’t give a number for stopping distance.
+
+If asked how to make it faster: the slowest step is sending the picture over USB, so a faster camera link would help most.</aside>
+</section>

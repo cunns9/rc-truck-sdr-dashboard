@@ -1,0 +1,19 @@
+<section id="sensors" class="light">
+<h2>Why it needs two sensors</h2>
+<p class="lead">The camera covers the 6 ft range. The ultrasonic sensor covers the space too close for the camera to see a whole person.</p>
+<table>
+<tr><th style="width:26%">Where</th><th style="width:37%">Camera</th><th style="width:37%">Ultrasonic sensor</th></tr>
+<tr><td>Person at 1 ft</td><td>Sees only a torso, no person found</td><td><b>Read 29–31 cm every time</b></td></tr>
+<tr><td>Person at 5 ft</td><td><b>Found in 100% of samples</b></td><td>Found in 17% of samples</td></tr>
+<tr><td>Person at 6 ft</td><td><b>Found in 100% of samples</b></td><td>Not found</td></tr>
+<tr><td>Chair, nobody there</td><td><b>Didn’t stop</b></td><td>Stopped by mistake</td></tr>
+</table>
+<p class="source push">5 and 6 ft: December 16, 2026, one person, 48 samples each. 1 ft and chair (one test at 3 ft): December 4, 2026.</p>
+<aside>Each sensor is strong where the other one is weak.
+
+The camera can tell a person from a chair, and it works out to 6 feet. But right up close it only sees a torso and may not recognize a person.
+
+The ultrasonic sensor is very steady up close. Farther out it misses people, probably because soft clothing absorbs the sound. It also can’t tell a chair from a person.
+
+Be honest if asked: these are small checks, not a full success rate. The full plan is 80 trials.</aside>
+</section>
